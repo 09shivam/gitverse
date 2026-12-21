@@ -1,0 +1,4119 @@
+{
+  "generatedAt": "2026-12-21T14:01:14.510Z",
+  "repoCount": 240,
+  "repos": [
+    {
+      "full": "pytorch/pytorch",
+      "domain": "ai",
+      "ecosystem": "Deep Learning",
+      "stars": 106223,
+      "forks": 30355,
+      "contributors": 7477,
+      "recentCommits": 5456,
+      "trendScore": 0.326,
+      "newScore": 0.083,
+      "contributionScore": 0.414,
+      "createdAt": "2016-08-13T05:26:41Z",
+      "pushedAt": "2026-12-21T13:50:07Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "tensorflow/tensorflow",
+      "domain": "ai",
+      "ecosystem": "Deep Learning",
+      "stars": 200286,
+      "forks": 76834,
+      "contributors": 5503,
+      "recentCommits": 5976,
+      "trendScore": 0.395,
+      "newScore": 0.155,
+      "contributionScore": 0.357,
+      "createdAt": "2015-11-07T01:19:20Z",
+      "pushedAt": "2026-12-21T13:47:52Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "huggingface/transformers",
+      "domain": "ai",
+      "ecosystem": "Deep Learning",
+      "stars": 170089,
+      "forks": 35554,
+      "contributors": 4361,
+      "recentCommits": 1878,
+      "trendScore": 0.325,
+      "newScore": 0.134,
+      "contributionScore": 0.266,
+      "createdAt": "2018-10-29T13:56:00Z",
+      "pushedAt": "2026-12-21T13:18:15Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "vllm-project/vllm",
+      "domain": "ai",
+      "ecosystem": "Deepseek V3",
+      "stars": 99261,
+      "forks": 26559,
+      "contributors": 4496,
+      "recentCommits": 15153,
+      "trendScore": 0.386,
+      "newScore": 0.085,
+      "contributionScore": 0.447,
+      "createdAt": "2023-02-09T11:23:20Z",
+      "pushedAt": "2026-12-21T13:47:39Z",
+      "discoverySignals": [
+        "seed",
+        "ai:active"
+      ]
+    },
+    {
+      "full": "langchain-ai/langchain",
+      "domain": "ai",
+      "ecosystem": "Ai Agents",
+      "stars": 151026,
+      "forks": 25354,
+      "contributors": 3758,
+      "recentCommits": 812,
+      "trendScore": 0.32,
+      "newScore": 0.128,
+      "contributionScore": 0.232,
+      "createdAt": "2022-10-17T02:58:36Z",
+      "pushedAt": "2026-12-21T08:40:13Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "facebook/react",
+      "domain": "web",
+      "ecosystem": "Declarative",
+      "stars": 251537,
+      "forks": 51977,
+      "contributors": 2034,
+      "recentCommits": 227,
+      "trendScore": 0.334,
+      "newScore": 0.193,
+      "contributionScore": 0.168,
+      "createdAt": "2013-05-24T16:15:54Z",
+      "pushedAt": "2026-12-21T07:38:27Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "vuejs/core",
+      "domain": "web",
+      "ecosystem": "Web Libraries",
+      "stars": 55314,
+      "forks": 9339,
+      "contributors": 691,
+      "recentCommits": 177,
+      "trendScore": 0.269,
+      "newScore": 0.044,
+      "contributionScore": 0.125,
+      "createdAt": "2018-06-12T13:49:36Z",
+      "pushedAt": "2026-12-21T12:52:54Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "vercel/next.js",
+      "domain": "web",
+      "ecosystem": "Server Rendering",
+      "stars": 144096,
+      "forks": 32192,
+      "contributors": 4210,
+      "recentCommits": 2477,
+      "trendScore": 0.317,
+      "newScore": 0.112,
+      "contributionScore": 0.269,
+      "createdAt": "2016-10-05T23:32:51Z",
+      "pushedAt": "2026-12-21T12:40:26Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "nodejs/node",
+      "domain": "web",
+      "ecosystem": "Js",
+      "stars": 122656,
+      "forks": 37562,
+      "contributors": 4621,
+      "recentCommits": 1436,
+      "trendScore": 0.315,
+      "newScore": 0.095,
+      "contributionScore": 0.268,
+      "createdAt": "2014-11-26T19:57:11Z",
+      "pushedAt": "2026-12-21T12:44:53Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "expressjs/express",
+      "domain": "web",
+      "ecosystem": "Express",
+      "stars": 69792,
+      "forks": 25804,
+      "contributors": 395,
+      "recentCommits": 16,
+      "trendScore": 0.231,
+      "newScore": 0.053,
+      "contributionScore": 0.091,
+      "createdAt": "2009-06-26T18:56:01Z",
+      "pushedAt": "2026-12-01T10:19:48Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "kubernetes/kubernetes",
+      "domain": "cloud",
+      "ecosystem": "Cncf",
+      "stars": 127848,
+      "forks": 44616,
+      "contributors": 6069,
+      "recentCommits": 2339,
+      "trendScore": 0.328,
+      "newScore": 0.098,
+      "contributionScore": 0.327,
+      "createdAt": "2014-06-06T22:56:04Z",
+      "pushedAt": "2026-12-21T13:09:54Z",
+      "discoverySignals": [
+        "seed",
+        "cloud:popular"
+      ]
+    },
+    {
+      "full": "moby/moby",
+      "domain": "cloud",
+      "ecosystem": "Containers",
+      "stars": 72433,
+      "forks": 19287,
+      "contributors": 2677,
+      "recentCommits": 882,
+      "trendScore": 0.276,
+      "newScore": 0.055,
+      "contributionScore": 0.195,
+      "createdAt": "2013-01-18T18:10:57Z",
+      "pushedAt": "2026-12-18T21:05:18Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "istio/istio",
+      "domain": "cloud",
+      "ecosystem": "Api Management",
+      "stars": 38603,
+      "forks": 8501,
+      "contributors": 1524,
+      "recentCommits": 468,
+      "trendScore": 0.267,
+      "newScore": 0.03,
+      "contributionScore": 0.155,
+      "createdAt": "2016-11-18T23:57:21Z",
+      "pushedAt": "2026-12-21T13:23:10Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "envoyproxy/envoy",
+      "domain": "cloud",
+      "ecosystem": "Cats Over Dogs",
+      "stars": 29419,
+      "forks": 5807,
+      "contributors": 1868,
+      "recentCommits": 1551,
+      "trendScore": 0.268,
+      "newScore": 0.023,
+      "contributionScore": 0.181,
+      "createdAt": "2016-08-08T15:07:24Z",
+      "pushedAt": "2026-12-21T12:45:29Z",
+      "discoverySignals": [
+        "seed",
+        "cloud:popular"
+      ]
+    },
+    {
+      "full": "hashicorp/terraform",
+      "domain": "devops",
+      "ecosystem": "Cloud Management",
+      "stars": 50542,
+      "forks": 10584,
+      "contributors": 2342,
+      "recentCommits": 197,
+      "trendScore": 0.255,
+      "newScore": 0.039,
+      "contributionScore": 0.173,
+      "createdAt": "2014-03-13T22:25:48Z",
+      "pushedAt": "2026-12-16T23:50:33Z",
+      "discoverySignals": [
+        "seed",
+        "devops:popular"
+      ]
+    },
+    {
+      "full": "opentofu/opentofu",
+      "domain": "devops",
+      "ecosystem": "DevOps Libraries",
+      "stars": 31305,
+      "forks": 1481,
+      "contributors": 2373,
+      "recentCommits": 241,
+      "trendScore": 0.255,
+      "newScore": 0.027,
+      "contributionScore": 0.177,
+      "createdAt": "2023-08-16T20:01:36Z",
+      "pushedAt": "2026-12-19T02:23:51Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "ansible/ansible",
+      "domain": "devops",
+      "ecosystem": "Ansible",
+      "stars": 71871,
+      "forks": 24339,
+      "contributors": 6972,
+      "recentCommits": 107,
+      "trendScore": 0.275,
+      "newScore": 0.055,
+      "contributionScore": 0.322,
+      "createdAt": "2012-03-06T14:58:02Z",
+      "pushedAt": "2026-12-17T15:55:01Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "jenkinsci/jenkins",
+      "domain": "devops",
+      "ecosystem": "Continuous Delivery",
+      "stars": 26863,
+      "forks": 9880,
+      "contributors": 1261,
+      "recentCommits": 547,
+      "trendScore": 0.267,
+      "newScore": 0.02,
+      "contributionScore": 0.148,
+      "createdAt": "2010-11-22T21:21:23Z",
+      "pushedAt": "2026-12-21T11:02:15Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "apache/spark",
+      "domain": "data_engineering",
+      "ecosystem": "Big Data",
+      "stars": 44824,
+      "forks": 29574,
+      "contributors": 3712,
+      "recentCommits": 1477,
+      "trendScore": 0.298,
+      "newScore": 0.034,
+      "contributionScore": 0.239,
+      "createdAt": "2014-02-25T08:00:08Z",
+      "pushedAt": "2026-12-21T13:00:07Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "apache/airflow",
+      "domain": "data_engineering",
+      "ecosystem": "Apache Airflow",
+      "stars": 48002,
+      "forks": 18663,
+      "contributors": 4935,
+      "recentCommits": 3064,
+      "trendScore": 0.293,
+      "newScore": 0.037,
+      "contributionScore": 0.3,
+      "createdAt": "2015-04-13T18:04:58Z",
+      "pushedAt": "2026-12-21T13:27:00Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "apache/kafka",
+      "domain": "data_engineering",
+      "ecosystem": "Kafka",
+      "stars": 34527,
+      "forks": 15777,
+      "contributors": 1840,
+      "recentCommits": 792,
+      "trendScore": 0.276,
+      "newScore": 0.026,
+      "contributionScore": 0.17,
+      "createdAt": "2011-08-15T18:06:16Z",
+      "pushedAt": "2026-12-21T13:49:42Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "dbt-labs/dbt-core",
+      "domain": "data_engineering",
+      "ecosystem": "Business Intelligence",
+      "stars": 14331,
+      "forks": 2741,
+      "contributors": 467,
+      "recentCommits": 1292,
+      "trendScore": 0.256,
+      "newScore": 0.011,
+      "contributionScore": 0.13,
+      "createdAt": "2016-03-10T02:38:00Z",
+      "pushedAt": "2026-12-19T18:32:26Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "postgres/postgres",
+      "domain": "databases",
+      "ecosystem": "Databases Libraries",
+      "stars": 23255,
+      "forks": 6111,
+      "contributors": 58,
+      "recentCommits": 835,
+      "trendScore": 0.263,
+      "newScore": 0.018,
+      "contributionScore": 0.113,
+      "createdAt": "2010-09-21T11:35:45Z",
+      "pushedAt": "2026-12-21T12:46:19Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "redis/redis",
+      "domain": "databases",
+      "ecosystem": "Distributed Systems",
+      "stars": 78107,
+      "forks": 25000,
+      "contributors": 981,
+      "recentCommits": 321,
+      "trendScore": 0.278,
+      "newScore": 0.059,
+      "contributionScore": 0.132,
+      "createdAt": "2009-03-21T22:32:25Z",
+      "pushedAt": "2026-12-18T02:04:11Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "duckdb/duckdb",
+      "domain": "databases",
+      "ecosystem": "Embedded Database",
+      "stars": 44204,
+      "forks": 4375,
+      "contributors": 1039,
+      "recentCommits": 12472,
+      "trendScore": 0.324,
+      "newScore": 0.035,
+      "contributionScore": 0.299,
+      "createdAt": "2018-06-26T15:04:45Z",
+      "pushedAt": "2026-12-21T13:19:53Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "pgvector/pgvector",
+      "domain": "databases",
+      "ecosystem": "Approximate Nearest Neighbor Search",
+      "stars": 24080,
+      "forks": 1444,
+      "contributors": 28,
+      "recentCommits": 220,
+      "trendScore": 0.253,
+      "newScore": 0.02,
+      "contributionScore": 0.102,
+      "createdAt": "2021-04-20T21:13:52Z",
+      "pushedAt": "2026-12-20T01:18:18Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "aquasecurity/trivy",
+      "domain": "cloud",
+      "ecosystem": "Infrastructure As Code",
+      "stars": 41256,
+      "forks": 1106,
+      "contributors": 588,
+      "recentCommits": 174,
+      "trendScore": 0.257,
+      "newScore": 0.033,
+      "contributionScore": 0.121,
+      "createdAt": "2019-04-11T01:01:07Z",
+      "pushedAt": "2026-12-21T13:28:35Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "semgrep/semgrep",
+      "domain": "web",
+      "ecosystem": "Static Analysis",
+      "stars": 18404,
+      "forks": 1254,
+      "contributors": 250,
+      "recentCommits": 238,
+      "trendScore": 0.254,
+      "newScore": 0.015,
+      "contributionScore": 0.111,
+      "createdAt": "2019-12-13T09:29:54Z",
+      "pushedAt": "2026-12-21T00:02:37Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "zaproxy/zaproxy",
+      "domain": "security",
+      "ecosystem": "Security Scanner",
+      "stars": 16526,
+      "forks": 2777,
+      "contributors": 288,
+      "recentCommits": 117,
+      "trendScore": 0.255,
+      "newScore": 0.013,
+      "contributionScore": 0.111,
+      "createdAt": "2015-06-03T16:55:01Z",
+      "pushedAt": "2026-12-21T10:14:07Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "gitleaks/gitleaks",
+      "domain": "ai",
+      "ecosystem": "Ai Powered",
+      "stars": 31982,
+      "forks": 2493,
+      "contributors": 234,
+      "recentCommits": 0,
+      "trendScore": 0.222,
+      "newScore": 0.025,
+      "contributionScore": 0.094,
+      "createdAt": "2018-01-27T18:19:31Z",
+      "pushedAt": "2026-12-09T04:11:55Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "bitcoin/bitcoin",
+      "domain": "blockchain",
+      "ecosystem": "C Plus Plus",
+      "stars": 92511,
+      "forks": 39656,
+      "contributors": 1384,
+      "recentCommits": 912,
+      "trendScore": 0.31,
+      "newScore": 0.07,
+      "contributionScore": 0.157,
+      "createdAt": "2010-12-19T15:16:43Z",
+      "pushedAt": "2026-12-21T08:38:59Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "ethereum/go-ethereum",
+      "domain": "blockchain",
+      "ecosystem": "Blockchain",
+      "stars": 51509,
+      "forks": 22095,
+      "contributors": 1321,
+      "recentCommits": 294,
+      "trendScore": 0.283,
+      "newScore": 0.04,
+      "contributionScore": 0.146,
+      "createdAt": "2013-12-26T13:05:46Z",
+      "pushedAt": "2026-12-21T12:30:03Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "hyperledger/fabric",
+      "domain": "blockchain",
+      "ecosystem": "Distributed Ledger",
+      "stars": 16803,
+      "forks": 9086,
+      "contributors": 595,
+      "recentCommits": 77,
+      "trendScore": 0.261,
+      "newScore": 0.013,
+      "contributionScore": 0.119,
+      "createdAt": "2016-08-25T16:05:27Z",
+      "pushedAt": "2026-12-20T16:55:16Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "foundry-rs/foundry",
+      "domain": "blockchain",
+      "ecosystem": "Smart Contracts",
+      "stars": 10814,
+      "forks": 2783,
+      "contributors": 802,
+      "recentCommits": 2463,
+      "trendScore": 0.268,
+      "newScore": 0.009,
+      "contributionScore": 0.159,
+      "createdAt": "2021-09-08T11:23:11Z",
+      "pushedAt": "2026-12-21T13:30:52Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "godotengine/godot",
+      "domain": "game_dev",
+      "ecosystem": "Game Development",
+      "stars": 122609,
+      "forks": 28075,
+      "contributors": 4060,
+      "recentCommits": 1784,
+      "trendScore": 0.296,
+      "newScore": 0.094,
+      "contributionScore": 0.252,
+      "createdAt": "2014-01-04T16:05:36Z",
+      "pushedAt": "2026-12-18T21:57:18Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "bevyengine/bevy",
+      "domain": "game_dev",
+      "ecosystem": "Game Development",
+      "stars": 50665,
+      "forks": 5221,
+      "contributors": 1782,
+      "recentCommits": 740,
+      "trendScore": 0.264,
+      "newScore": 0.041,
+      "contributionScore": 0.166,
+      "createdAt": "2020-01-18T21:13:55Z",
+      "pushedAt": "2026-12-20T08:36:04Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "cocos/cocos-engine",
+      "domain": "game_dev",
+      "ecosystem": "Game Development",
+      "stars": 9999,
+      "forks": 2158,
+      "contributors": 232,
+      "recentCommits": 3,
+      "trendScore": 0.241,
+      "newScore": 0.008,
+      "contributionScore": 0.103,
+      "createdAt": "2015-12-05T03:28:59Z",
+      "pushedAt": "2026-12-17T03:50:57Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "libsdl-org/SDL",
+      "domain": "game_dev",
+      "ecosystem": "Sdl",
+      "stars": 17246,
+      "forks": 3253,
+      "contributors": 1037,
+      "recentCommits": 846,
+      "trendScore": 0.259,
+      "newScore": 0.014,
+      "contributionScore": 0.144,
+      "createdAt": "2021-01-15T19:55:54Z",
+      "pushedAt": "2026-12-20T21:27:22Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "deepseek-ai/DeepSeek-R1",
+      "domain": "ai",
+      "ecosystem": "AI Libraries",
+      "stars": 92105,
+      "forks": 11653,
+      "contributors": 12,
+      "recentCommits": 0,
+      "trendScore": 0.061,
+      "newScore": 0.09,
+      "contributionScore": 0,
+      "createdAt": "2025-01-20T11:57:28Z",
+      "pushedAt": "2025-06-27T08:35:54Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "deepseek-ai/DeepSeek-V3",
+      "domain": "ai",
+      "ecosystem": "AI Libraries",
+      "stars": 105049,
+      "forks": 16739,
+      "contributors": 26,
+      "recentCommits": 0,
+      "trendScore": 0.072,
+      "newScore": 0.102,
+      "contributionScore": 0.001,
+      "createdAt": "2024-12-26T09:52:40Z",
+      "pushedAt": "2025-08-28T03:24:37Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "openai/codex",
+      "domain": "ai",
+      "ecosystem": "AI Libraries",
+      "stars": 139483,
+      "forks": 22082,
+      "contributors": 781,
+      "recentCommits": 3916,
+      "trendScore": 0.377,
+      "newScore": 0.142,
+      "contributionScore": 0.177,
+      "createdAt": "2025-04-13T05:37:54Z",
+      "pushedAt": "2026-12-21T13:40:17Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "anthropics/claude-code",
+      "domain": "ai",
+      "ecosystem": "AI Libraries",
+      "stars": 159980,
+      "forks": 24822,
+      "contributors": 60,
+      "recentCommits": 428,
+      "trendScore": 0.367,
+      "newScore": 0.159,
+      "contributionScore": 0.107,
+      "createdAt": "2025-02-22T17:41:21Z",
+      "pushedAt": "2026-12-21T04:34:57Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "browser-use/browser-use",
+      "domain": "ai",
+      "ecosystem": "Ai Agents",
+      "stars": 124034,
+      "forks": 13930,
+      "contributors": 385,
+      "recentCommits": 1494,
+      "trendScore": 0.331,
+      "newScore": 0.119,
+      "contributionScore": 0.132,
+      "createdAt": "2024-10-31T16:00:56Z",
+      "pushedAt": "2026-12-21T11:25:57Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "microsoft/markitdown",
+      "domain": "ai",
+      "ecosystem": "Autogen Extension",
+      "stars": 203256,
+      "forks": 15628,
+      "contributors": 136,
+      "recentCommits": 30,
+      "trendScore": 0.342,
+      "newScore": 0.195,
+      "contributionScore": 0.097,
+      "createdAt": "2024-11-13T19:56:40Z",
+      "pushedAt": "2026-12-14T08:12:46Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "huggingface/smolagents",
+      "domain": "ai",
+      "ecosystem": "AI Libraries",
+      "stars": 30930,
+      "forks": 3386,
+      "contributors": 226,
+      "recentCommits": 46,
+      "trendScore": 0.268,
+      "newScore": 0.03,
+      "contributionScore": 0.108,
+      "createdAt": "2024-12-05T11:28:04Z",
+      "pushedAt": "2026-12-21T09:10:50Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "electric-sql/pglite",
+      "domain": "databases",
+      "ecosystem": "Database",
+      "stars": 16474,
+      "forks": 505,
+      "contributors": 100,
+      "recentCommits": 97,
+      "trendScore": 0.257,
+      "newScore": 0.015,
+      "contributionScore": 0.104,
+      "createdAt": "2024-02-19T14:37:38Z",
+      "pushedAt": "2026-12-21T13:41:20Z",
+      "discoverySignals": [
+        "seed"
+      ]
+    },
+    {
+      "full": "affaan-m/ECC",
+      "domain": "ai",
+      "ecosystem": "Ai Agents",
+      "stars": 326050,
+      "forks": 47650,
+      "contributors": 617,
+      "recentCommits": 1927,
+      "trendScore": 0.658,
+      "newScore": 0.449,
+      "contributionScore": 0.145,
+      "createdAt": "2026-01-18T00:51:51Z",
+      "pushedAt": "2026-12-21T13:22:24Z",
+      "discoverySignals": [
+        "ai:new",
+        "ai:popular"
+      ]
+    },
+    {
+      "full": "multica-ai/andrej-karpathy-skills",
+      "domain": "ai",
+      "ecosystem": "AI Libraries",
+      "stars": 242357,
+      "forks": 24119,
+      "contributors": 7,
+      "recentCommits": 0,
+      "trendScore": 0.289,
+      "newScore": 0.362,
+      "contributionScore": 0,
+      "createdAt": "2026-01-27T03:53:13Z",
+      "pushedAt": "2026-04-20T10:05:04Z",
+      "discoverySignals": [
+        "ai:new",
+        "ai:popular"
+      ]
+    },
+    {
+      "full": "DietrichGebert/ponytail",
+      "domain": "ai",
+      "ecosystem": "Agent Skills",
+      "stars": 217559,
+      "forks": 12827,
+      "contributors": 144,
+      "recentCommits": 171,
+      "trendScore": 0.643,
+      "newScore": 0.617,
+      "contributionScore": 0.099,
+      "createdAt": "2026-06-12T00:52:37Z",
+      "pushedAt": "2026-12-14T17:44:57Z",
+      "discoverySignals": [
+        "ai:new",
+        "ai:popular"
+      ]
+    },
+    {
+      "full": "Graphify-Labs/graphify",
+      "domain": "ai",
+      "ecosystem": "Ai Agents",
+      "stars": 163442,
+      "forks": 15806,
+      "contributors": 475,
+      "recentCommits": 1587,
+      "trendScore": 0.495,
+      "newScore": 0.384,
+      "contributionScore": 0.136,
+      "createdAt": "2026-04-03T15:49:07Z",
+      "pushedAt": "2026-12-20T21:13:47Z",
+      "discoverySignals": [
+        "ai:new"
+      ]
+    },
+    {
+      "full": "JuliusBrussee/caveman",
+      "domain": "ai",
+      "ecosystem": "Claude Code",
+      "stars": 127991,
+      "forks": 7502,
+      "contributors": 117,
+      "recentCommits": 1094,
+      "trendScore": 0.422,
+      "newScore": 0.336,
+      "contributionScore": 0.112,
+      "createdAt": "2026-04-04T10:03:00Z",
+      "pushedAt": "2026-12-16T05:14:27Z",
+      "discoverySignals": [
+        "ai:new"
+      ]
+    },
+    {
+      "full": "paperclipai/paperclip",
+      "domain": "ai",
+      "ecosystem": "Agent Orchestration",
+      "stars": 123462,
+      "forks": 20615,
+      "contributors": 364,
+      "recentCommits": 10686,
+      "trendScore": 0.478,
+      "newScore": 0.271,
+      "contributionScore": 0.254,
+      "createdAt": "2026-03-02T15:01:51Z",
+      "pushedAt": "2026-12-21T13:53:10Z",
+      "discoverySignals": [
+        "ai:new"
+      ]
+    },
+    {
+      "full": "tt-a1i/archify",
+      "domain": "ai",
+      "ecosystem": "Agent Skills",
+      "stars": 112910,
+      "forks": 7775,
+      "contributors": 133,
+      "recentCommits": 1943,
+      "trendScore": 0.427,
+      "newScore": 0.334,
+      "contributionScore": 0.13,
+      "createdAt": "2026-04-15T05:27:37Z",
+      "pushedAt": "2026-12-21T05:20:11Z",
+      "discoverySignals": [
+        "ai:new"
+      ]
+    },
+    {
+      "full": "Ebony-Vinyl/dsh-our-free-model",
+      "domain": "ai",
+      "ecosystem": "Ai Agents",
+      "stars": 100499,
+      "forks": 2929,
+      "contributors": 70,
+      "recentCommits": 1482,
+      "trendScore": 0.661,
+      "newScore": 0.691,
+      "contributionScore": 0.122,
+      "createdAt": "2026-09-24T16:17:19Z",
+      "pushedAt": "2026-12-21T08:15:13Z",
+      "discoverySignals": [
+        "ai:new"
+      ]
+    },
+    {
+      "full": "CherryHQ/cherry-studio",
+      "domain": "ai",
+      "ecosystem": "Agent Skills",
+      "stars": 54661,
+      "forks": 5426,
+      "contributors": 583,
+      "recentCommits": 3665,
+      "trendScore": 0.296,
+      "newScore": 0.05,
+      "contributionScore": 0.167,
+      "createdAt": "2024-05-24T01:56:26Z",
+      "pushedAt": "2026-12-21T13:53:00Z",
+      "discoverySignals": [
+        "ai:active"
+      ]
+    },
+    {
+      "full": "noonghunna/club-3090",
+      "domain": "ai",
+      "ecosystem": "AI Libraries",
+      "stars": 2558,
+      "forks": 174,
+      "contributors": 43,
+      "recentCommits": 1192,
+      "trendScore": 0.26,
+      "newScore": 0.196,
+      "contributionScore": 0.117,
+      "createdAt": "2026-04-28T10:08:59Z",
+      "pushedAt": "2026-12-21T13:47:45Z",
+      "discoverySignals": [
+        "ai:active"
+      ]
+    },
+    {
+      "full": "Manina-AI/manina",
+      "domain": "ai",
+      "ecosystem": "Android Automation",
+      "stars": 291,
+      "forks": 34,
+      "contributors": 4,
+      "recentCommits": 871,
+      "trendScore": 0.259,
+      "newScore": 0.519,
+      "contributionScore": 0.112,
+      "createdAt": "2026-11-29T15:32:52Z",
+      "pushedAt": "2026-12-21T13:53:24Z",
+      "discoverySignals": [
+        "ai:active"
+      ]
+    },
+    {
+      "full": "QwenLM/qwen-code",
+      "domain": "ai",
+      "ecosystem": "Ai Agent",
+      "stars": 31508,
+      "forks": 3674,
+      "contributors": 692,
+      "recentCommits": 8124,
+      "trendScore": 0.316,
+      "newScore": 0.033,
+      "contributionScore": 0.23,
+      "createdAt": "2025-06-26T01:37:46Z",
+      "pushedAt": "2026-12-21T13:47:20Z",
+      "discoverySignals": [
+        "ai:active"
+      ]
+    },
+    {
+      "full": "bytesbay/pi-gpui",
+      "domain": "ai",
+      "ecosystem": "Ai Coding Agent",
+      "stars": 288,
+      "forks": 46,
+      "contributors": 13,
+      "recentCommits": 263,
+      "trendScore": 0.254,
+      "newScore": 0.481,
+      "contributionScore": 0.104,
+      "createdAt": "2026-11-04T22:12:59Z",
+      "pushedAt": "2026-12-21T13:47:14Z",
+      "discoverySignals": [
+        "ai:active"
+      ]
+    },
+    {
+      "full": "inkeep/openknowledge",
+      "domain": "ai",
+      "ecosystem": "2nd Brain",
+      "stars": 5043,
+      "forks": 346,
+      "contributors": 16,
+      "recentCommits": 1382,
+      "trendScore": 0.266,
+      "newScore": 0.255,
+      "contributionScore": 0.119,
+      "createdAt": "2026-06-03T11:12:40Z",
+      "pushedAt": "2026-12-21T13:46:39Z",
+      "discoverySignals": [
+        "ai:active"
+      ]
+    },
+    {
+      "full": "HiveForensics-AI/knolo-core",
+      "domain": "ai",
+      "ecosystem": "Agent Skills",
+      "stars": 1079,
+      "forks": 353,
+      "contributors": 79,
+      "recentCommits": 804,
+      "trendScore": 0.255,
+      "newScore": 0.001,
+      "contributionScore": 0.113,
+      "createdAt": "2025-08-24T20:27:08Z",
+      "pushedAt": "2026-12-21T13:49:36Z",
+      "discoverySignals": [
+        "ai:active"
+      ]
+    },
+    {
+      "full": "NousResearch/hermes-agent",
+      "domain": "ai",
+      "ecosystem": "Ai Agent",
+      "stars": 275076,
+      "forks": 62891,
+      "contributors": 7740,
+      "recentCommits": 48912,
+      "trendScore": 0.766,
+      "newScore": 0.294,
+      "contributionScore": 1,
+      "createdAt": "2025-07-22T22:22:28Z",
+      "pushedAt": "2026-12-21T13:50:18Z",
+      "discoverySignals": [
+        "ai:popular"
+      ]
+    },
+    {
+      "full": "firecrawl/firecrawl",
+      "domain": "ai",
+      "ecosystem": "Ai Agents",
+      "stars": 222569,
+      "forks": 11705,
+      "contributors": 182,
+      "recentCommits": 774,
+      "trendScore": 0.348,
+      "newScore": 0.203,
+      "contributionScore": 0.116,
+      "createdAt": "2024-04-15T21:02:29Z",
+      "pushedAt": "2026-12-21T12:59:15Z",
+      "discoverySignals": [
+        "ai:popular"
+      ]
+    },
+    {
+      "full": "ollama/ollama",
+      "domain": "ai",
+      "ecosystem": "Gpt Oss",
+      "stars": 190935,
+      "forks": 19769,
+      "contributors": 644,
+      "recentCommits": 347,
+      "trendScore": 0.329,
+      "newScore": 0.166,
+      "contributionScore": 0.125,
+      "createdAt": "2023-06-26T19:39:32Z",
+      "pushedAt": "2026-12-21T08:58:51Z",
+      "discoverySignals": [
+        "ai:popular"
+      ]
+    },
+    {
+      "full": "Significant-Gravitas/AutoGPT",
+      "domain": "ai",
+      "ecosystem": "Agentic Ai",
+      "stars": 188659,
+      "forks": 45774,
+      "contributors": 893,
+      "recentCommits": 3804,
+      "trendScore": 0.375,
+      "newScore": 0.162,
+      "contributionScore": 0.179,
+      "createdAt": "2023-03-16T09:21:07Z",
+      "pushedAt": "2026-12-21T13:15:18Z",
+      "discoverySignals": [
+        "ai:popular"
+      ]
+    },
+    {
+      "full": "f/prompts.chat",
+      "domain": "ai",
+      "ecosystem": "Artificial Intelligence",
+      "stars": 180465,
+      "forks": 22889,
+      "contributors": 1617,
+      "recentCommits": 2815,
+      "trendScore": 0.335,
+      "newScore": 0.153,
+      "contributionScore": 0.189,
+      "createdAt": "2022-12-05T13:54:13Z",
+      "pushedAt": "2026-12-21T07:07:22Z",
+      "discoverySignals": [
+        "ai:popular"
+      ]
+    },
+    {
+      "full": "Leonxlnx/taste-skill",
+      "domain": "web",
+      "ecosystem": "Agent Skills",
+      "stars": 131925,
+      "forks": 8976,
+      "contributors": 36,
+      "recentCommits": 1753,
+      "trendScore": 0.421,
+      "newScore": 0.263,
+      "contributionScore": 0.124,
+      "createdAt": "2026-02-19T21:44:05Z",
+      "pushedAt": "2026-12-21T10:47:15Z",
+      "discoverySignals": [
+        "ai:new",
+        "web:new",
+        "web:popular"
+      ]
+    },
+    {
+      "full": "addyosmani/agent-skills",
+      "domain": "ai",
+      "ecosystem": "Agent Skills",
+      "stars": 126029,
+      "forks": 13131,
+      "contributors": 119,
+      "recentCommits": 211,
+      "trendScore": 0.406,
+      "newScore": 0.248,
+      "contributionScore": 0.105,
+      "createdAt": "2026-02-15T20:20:26Z",
+      "pushedAt": "2026-12-19T18:46:25Z",
+      "discoverySignals": [
+        "ai:new"
+      ]
+    },
+    {
+      "full": "Panniantong/Agent-Reach",
+      "domain": "ai",
+      "ecosystem": "Agent Infrastructure",
+      "stars": 122646,
+      "forks": 11140,
+      "contributors": 57,
+      "recentCommits": 115,
+      "trendScore": 0.407,
+      "newScore": 0.258,
+      "contributionScore": 0.103,
+      "createdAt": "2026-02-24T02:10:24Z",
+      "pushedAt": "2026-12-21T11:03:38Z",
+      "discoverySignals": [
+        "ai:new"
+      ]
+    },
+    {
+      "full": "nexu-io/open-design",
+      "domain": "ai",
+      "ecosystem": "Agent Skills",
+      "stars": 112987,
+      "forks": 12655,
+      "contributors": 457,
+      "recentCommits": 198,
+      "trendScore": 0.433,
+      "newScore": 0.358,
+      "contributionScore": 0.117,
+      "createdAt": "2026-04-28T04:25:20Z",
+      "pushedAt": "2026-12-21T12:29:54Z",
+      "discoverySignals": [
+        "ai:new"
+      ]
+    },
+    {
+      "full": "karpathy/autoresearch",
+      "domain": "ai",
+      "ecosystem": "AI Libraries",
+      "stars": 102697,
+      "forks": 14008,
+      "contributors": 9,
+      "recentCommits": 0,
+      "trendScore": 0.142,
+      "newScore": 0.251,
+      "contributionScore": 0,
+      "createdAt": "2026-03-06T22:00:43Z",
+      "pushedAt": "2026-03-26T00:07:37Z",
+      "discoverySignals": [
+        "ai:new"
+      ]
+    },
+    {
+      "full": "pbakaus/impeccable",
+      "domain": "ai",
+      "ecosystem": "Agent Skills",
+      "stars": 129113,
+      "forks": 7908,
+      "contributors": 78,
+      "recentCommits": 2714,
+      "trendScore": 0.387,
+      "newScore": 0.151,
+      "contributionScore": 0.139,
+      "createdAt": "2025-11-16T01:52:04Z",
+      "pushedAt": "2026-12-21T13:49:57Z",
+      "discoverySignals": [
+        "ai:active"
+      ]
+    },
+    {
+      "full": "agentclientprotocol/registry",
+      "domain": "ai",
+      "ecosystem": "Acp",
+      "stars": 505,
+      "forks": 481,
+      "contributors": 84,
+      "recentCommits": 975,
+      "trendScore": 0.256,
+      "newScore": 0.001,
+      "contributionScore": 0.116,
+      "createdAt": "2025-12-17T12:59:03Z",
+      "pushedAt": "2026-12-21T13:53:17Z",
+      "discoverySignals": [
+        "ai:active"
+      ]
+    },
+    {
+      "full": "nexu-io/opengame",
+      "domain": "game_dev",
+      "ecosystem": "Agent Skills",
+      "stars": 7375,
+      "forks": 1112,
+      "contributors": 67,
+      "recentCommits": 1441,
+      "trendScore": 0.357,
+      "newScore": 0.565,
+      "contributionScore": 0.121,
+      "createdAt": "2026-11-25T10:35:45Z",
+      "pushedAt": "2026-12-21T13:52:55Z",
+      "discoverySignals": [
+        "ai:active"
+      ]
+    },
+    {
+      "full": "open-metadata/OpenMetadata",
+      "domain": "web",
+      "ecosystem": "Context Layer",
+      "stars": 16139,
+      "forks": 2589,
+      "contributors": 577,
+      "recentCommits": 4314,
+      "trendScore": 0.278,
+      "newScore": 0.013,
+      "contributionScore": 0.176,
+      "createdAt": "2021-08-01T21:17:17Z",
+      "pushedAt": "2026-12-21T13:53:17Z",
+      "discoverySignals": [
+        "ai:active"
+      ]
+    },
+    {
+      "full": "bex-co/bex",
+      "domain": "devops",
+      "ecosystem": "Ai Agents",
+      "stars": 1959,
+      "forks": 219,
+      "contributors": 11,
+      "recentCommits": 12664,
+      "trendScore": 0.316,
+      "newScore": 0.002,
+      "contributionScore": 0.269,
+      "createdAt": "2024-04-30T01:49:56Z",
+      "pushedAt": "2026-12-21T13:47:08Z",
+      "discoverySignals": [
+        "ai:active",
+        "cloud:active"
+      ]
+    },
+    {
+      "full": "obra/superpowers",
+      "domain": "ai",
+      "ecosystem": "Subagent Driven Development",
+      "stars": 341608,
+      "forks": 30392,
+      "contributors": 44,
+      "recentCommits": 5,
+      "trendScore": 0.554,
+      "newScore": 0.387,
+      "contributionScore": 0.098,
+      "createdAt": "2025-10-09T19:45:18Z",
+      "pushedAt": "2026-12-18T17:52:18Z",
+      "discoverySignals": [
+        "ai:popular"
+      ]
+    },
+    {
+      "full": "msitarzewski/agency-agents",
+      "domain": "ai",
+      "ecosystem": "AI Libraries",
+      "stars": 177135,
+      "forks": 28967,
+      "contributors": 116,
+      "recentCommits": 243,
+      "trendScore": 0.427,
+      "newScore": 0.201,
+      "contributionScore": 0.105,
+      "createdAt": "2025-10-13T12:12:29Z",
+      "pushedAt": "2026-12-20T03:12:39Z",
+      "discoverySignals": [
+        "ai:popular",
+        "web:popular"
+      ]
+    },
+    {
+      "full": "langgenius/dify",
+      "domain": "ai",
+      "ecosystem": "Agentic Ai",
+      "stars": 163452,
+      "forks": 25915,
+      "contributors": 1695,
+      "recentCommits": 3334,
+      "trendScore": 0.342,
+      "newScore": 0.141,
+      "contributionScore": 0.199,
+      "createdAt": "2023-04-12T07:40:24Z",
+      "pushedAt": "2026-12-21T13:52:23Z",
+      "discoverySignals": [
+        "ai:popular"
+      ]
+    },
+    {
+      "full": "Snailclimb/JavaGuide",
+      "domain": "databases",
+      "ecosystem": "Context Engineering",
+      "stars": 159935,
+      "forks": 46050,
+      "contributors": 766,
+      "recentCommits": 67,
+      "trendScore": 0.321,
+      "newScore": 0.126,
+      "contributionScore": 0.123,
+      "createdAt": "2018-05-07T13:27:00Z",
+      "pushedAt": "2026-12-19T15:15:55Z",
+      "discoverySignals": [
+        "ai:popular"
+      ]
+    },
+    {
+      "full": "langflow-ai/langflow",
+      "domain": "ai",
+      "ecosystem": "Generative Ai",
+      "stars": 157407,
+      "forks": 10533,
+      "contributors": 420,
+      "recentCommits": 1310,
+      "trendScore": 0.309,
+      "newScore": 0.135,
+      "contributionScore": 0.131,
+      "createdAt": "2023-02-08T22:28:03Z",
+      "pushedAt": "2026-12-21T13:21:30Z",
+      "discoverySignals": [
+        "ai:popular"
+      ]
+    },
+    {
+      "full": "e2e-inc/e2e",
+      "domain": "web",
+      "ecosystem": "Agentic Testing",
+      "stars": 15262,
+      "forks": 893,
+      "contributors": 148,
+      "recentCommits": 2049,
+      "trendScore": 0.297,
+      "newScore": 0.349,
+      "contributionScore": 0.132,
+      "createdAt": "2026-07-22T09:29:04Z",
+      "pushedAt": "2026-12-21T13:43:30Z",
+      "discoverySignals": [
+        "web:new"
+      ]
+    },
+    {
+      "full": "tokio-rs/topcoat",
+      "domain": "web",
+      "ecosystem": "Web Libraries",
+      "stars": 7618,
+      "forks": 321,
+      "contributors": 44,
+      "recentCommits": 107,
+      "trendScore": 0.225,
+      "newScore": 0.166,
+      "contributionScore": 0.088,
+      "createdAt": "2026-04-03T14:27:27Z",
+      "pushedAt": "2026-12-08T14:44:48Z",
+      "discoverySignals": [
+        "web:new"
+      ]
+    },
+    {
+      "full": "longbridge/nsh",
+      "domain": "web",
+      "ecosystem": "Cross Platform",
+      "stars": 5341,
+      "forks": 460,
+      "contributors": 266,
+      "recentCommits": 5327,
+      "trendScore": 0.305,
+      "newScore": 0.465,
+      "contributionScore": 0.179,
+      "createdAt": "2026-10-14T14:59:36Z",
+      "pushedAt": "2026-12-21T13:24:56Z",
+      "discoverySignals": [
+        "web:new",
+        "web:active"
+      ]
+    },
+    {
+      "full": "laravel/rust",
+      "domain": "web",
+      "ecosystem": "Web Libraries",
+      "stars": 3785,
+      "forks": 191,
+      "contributors": 27,
+      "recentCommits": 225,
+      "trendScore": 0.261,
+      "newScore": 0.445,
+      "contributionScore": 0.101,
+      "createdAt": "2026-10-05T12:48:56Z",
+      "pushedAt": "2026-12-18T23:11:18Z",
+      "discoverySignals": [
+        "web:new"
+      ]
+    },
+    {
+      "full": "laravel/go",
+      "domain": "web",
+      "ecosystem": "Web Libraries",
+      "stars": 2499,
+      "forks": 96,
+      "contributors": 12,
+      "recentCommits": 126,
+      "trendScore": 0.265,
+      "newScore": 0.5,
+      "contributionScore": 0.099,
+      "createdAt": "2026-11-10T00:28:49Z",
+      "pushedAt": "2026-12-18T23:24:47Z",
+      "discoverySignals": [
+        "web:new"
+      ]
+    },
+    {
+      "full": "laravel/rust-framework",
+      "domain": "web",
+      "ecosystem": "Web Libraries",
+      "stars": 1410,
+      "forks": 315,
+      "contributors": 76,
+      "recentCommits": 2228,
+      "trendScore": 0.261,
+      "newScore": 0.438,
+      "contributionScore": 0.129,
+      "createdAt": "2026-10-05T12:48:53Z",
+      "pushedAt": "2026-12-18T23:23:40Z",
+      "discoverySignals": [
+        "web:new"
+      ]
+    },
+    {
+      "full": "nocompiler-dev/h5i",
+      "domain": "ai",
+      "ecosystem": "Ai Security",
+      "stars": 1070,
+      "forks": 84,
+      "contributors": 24,
+      "recentCommits": 169,
+      "trendScore": 0.236,
+      "newScore": 0.121,
+      "contributionScore": 0.096,
+      "createdAt": "2026-03-11T04:30:52Z",
+      "pushedAt": "2026-12-15T16:49:48Z",
+      "discoverySignals": [
+        "web:new"
+      ]
+    },
+    {
+      "full": "laravel/go-framework",
+      "domain": "web",
+      "ecosystem": "Web Libraries",
+      "stars": 837,
+      "forks": 182,
+      "contributors": 33,
+      "recentCommits": 1538,
+      "trendScore": 0.258,
+      "newScore": 0.491,
+      "contributionScore": 0.119,
+      "createdAt": "2026-11-10T00:29:21Z",
+      "pushedAt": "2026-12-18T23:41:18Z",
+      "discoverySignals": [
+        "web:new"
+      ]
+    },
+    {
+      "full": "akan-team/akanjs",
+      "domain": "web",
+      "ecosystem": "Agentic Ai",
+      "stars": 364,
+      "forks": 12,
+      "contributors": 6,
+      "recentCommits": 1006,
+      "trendScore": 0.255,
+      "newScore": 0,
+      "contributionScore": 0.114,
+      "createdAt": "2025-12-15T06:31:17Z",
+      "pushedAt": "2026-12-21T13:45:31Z",
+      "discoverySignals": [
+        "web:active"
+      ]
+    },
+    {
+      "full": "openMF/web-app",
+      "domain": "web",
+      "ecosystem": "Angular 7",
+      "stars": 410,
+      "forks": 1106,
+      "contributors": 204,
+      "recentCommits": 528,
+      "trendScore": 0.254,
+      "newScore": 0,
+      "contributionScore": 0.114,
+      "createdAt": "2018-05-22T00:04:59Z",
+      "pushedAt": "2026-12-21T13:42:33Z",
+      "discoverySignals": [
+        "web:active"
+      ]
+    },
+    {
+      "full": "zed-industries/gpui",
+      "domain": "web",
+      "ecosystem": "Cross Platform",
+      "stars": 8278,
+      "forks": 424,
+      "contributors": 492,
+      "recentCommits": 568,
+      "trendScore": 0.255,
+      "newScore": 0.007,
+      "contributionScore": 0.123,
+      "createdAt": "2022-06-20T19:43:39Z",
+      "pushedAt": "2026-12-21T13:38:54Z",
+      "discoverySignals": [
+        "web:active"
+      ]
+    },
+    {
+      "full": "onejs/one",
+      "domain": "web",
+      "ecosystem": "Local First",
+      "stars": 4804,
+      "forks": 146,
+      "contributors": 41,
+      "recentCommits": 2619,
+      "trendScore": 0.265,
+      "newScore": 0.004,
+      "contributionScore": 0.136,
+      "createdAt": "2023-10-02T03:31:40Z",
+      "pushedAt": "2026-12-21T13:33:40Z",
+      "discoverySignals": [
+        "web:active"
+      ]
+    },
+    {
+      "full": "microsoft/playwright",
+      "domain": "web",
+      "ecosystem": "E2e Testing",
+      "stars": 103040,
+      "forks": 7260,
+      "contributors": 839,
+      "recentCommits": 811,
+      "trendScore": 0.277,
+      "newScore": 0.082,
+      "contributionScore": 0.138,
+      "createdAt": "2019-11-15T18:32:42Z",
+      "pushedAt": "2026-12-21T13:31:58Z",
+      "discoverySignals": [
+        "web:active",
+        "web:popular"
+      ]
+    },
+    {
+      "full": "expo/expo",
+      "domain": "web",
+      "ecosystem": "App Framework",
+      "stars": 54199,
+      "forks": 15675,
+      "contributors": 2392,
+      "recentCommits": 3198,
+      "trendScore": 0.291,
+      "newScore": 0.042,
+      "contributionScore": 0.22,
+      "createdAt": "2016-08-15T17:14:25Z",
+      "pushedAt": "2026-12-21T13:54:36Z",
+      "discoverySignals": [
+        "web:active"
+      ]
+    },
+    {
+      "full": "apache/dubbo",
+      "domain": "web",
+      "ecosystem": "Distributed Systems",
+      "stars": 41568,
+      "forks": 26293,
+      "contributors": 747,
+      "recentCommits": 93,
+      "trendScore": 0.287,
+      "newScore": 0.032,
+      "contributionScore": 0.125,
+      "createdAt": "2012-06-19T07:56:02Z",
+      "pushedAt": "2026-12-21T13:47:06Z",
+      "discoverySignals": [
+        "web:active"
+      ]
+    },
+    {
+      "full": "twbs/bootstrap",
+      "domain": "web",
+      "ecosystem": "Css Framework",
+      "stars": 175222,
+      "forks": 78738,
+      "contributors": 1698,
+      "recentCommits": 402,
+      "trendScore": 0.362,
+      "newScore": 0.134,
+      "contributionScore": 0.16,
+      "createdAt": "2011-07-29T21:19:00Z",
+      "pushedAt": "2026-12-21T08:35:45Z",
+      "discoverySignals": [
+        "web:popular"
+      ]
+    },
+    {
+      "full": "D4Vinci/Scrapling",
+      "domain": "web",
+      "ecosystem": "Ai Scraping",
+      "stars": 110154,
+      "forks": 11628,
+      "contributors": 63,
+      "recentCommits": 214,
+      "trendScore": 0.314,
+      "newScore": 0.105,
+      "contributionScore": 0.105,
+      "createdAt": "2024-10-13T20:29:53Z",
+      "pushedAt": "2026-12-21T09:54:10Z",
+      "discoverySignals": [
+        "web:popular"
+      ]
+    },
+    {
+      "full": "fastapi/fastapi",
+      "domain": "web",
+      "ecosystem": "Json Schema",
+      "stars": 105609,
+      "forks": 10411,
+      "contributors": 907,
+      "recentCommits": 513,
+      "trendScore": 0.278,
+      "newScore": 0.084,
+      "contributionScore": 0.136,
+      "createdAt": "2018-12-08T08:21:47Z",
+      "pushedAt": "2026-12-21T07:36:55Z",
+      "discoverySignals": [
+        "web:popular"
+      ]
+    },
+    {
+      "full": "django/django",
+      "domain": "web",
+      "ecosystem": "Apps",
+      "stars": 90272,
+      "forks": 34513,
+      "contributors": 3560,
+      "recentCommits": 223,
+      "trendScore": 0.292,
+      "newScore": 0.069,
+      "contributionScore": 0.214,
+      "createdAt": "2012-04-28T02:47:18Z",
+      "pushedAt": "2026-12-18T08:44:50Z",
+      "discoverySignals": [
+        "web:popular"
+      ]
+    },
+    {
+      "full": "gin-gonic/gin",
+      "domain": "web",
+      "ecosystem": "Gin",
+      "stars": 89768,
+      "forks": 8866,
+      "contributors": 545,
+      "recentCommits": 11,
+      "trendScore": 0.261,
+      "newScore": 0.069,
+      "contributionScore": 0.115,
+      "createdAt": "2014-06-16T23:57:25Z",
+      "pushedAt": "2026-12-19T04:18:30Z",
+      "discoverySignals": [
+        "web:popular"
+      ]
+    },
+    {
+      "full": "laravel/laravel",
+      "domain": "web",
+      "ecosystem": "Laravel",
+      "stars": 85554,
+      "forks": 24687,
+      "contributors": 870,
+      "recentCommits": 11,
+      "trendScore": 0.273,
+      "newScore": 0.065,
+      "contributionScore": 0.123,
+      "createdAt": "2011-06-08T03:06:08Z",
+      "pushedAt": "2026-12-16T14:01:59Z",
+      "discoverySignals": [
+        "web:popular"
+      ]
+    },
+    {
+      "full": "pallets/flask",
+      "domain": "web",
+      "ecosystem": "Web Framework",
+      "stars": 73686,
+      "forks": 17374,
+      "contributors": 864,
+      "recentCommits": 7,
+      "trendScore": 0.132,
+      "newScore": 0.056,
+      "contributionScore": 0.07,
+      "createdAt": "2010-04-06T11:11:59Z",
+      "pushedAt": "2026-10-30T15:05:22Z",
+      "discoverySignals": [
+        "web:popular"
+      ]
+    },
+    {
+      "full": "zarazhangrui/frontend-slides",
+      "domain": "web",
+      "ecosystem": "Ai Slides",
+      "stars": 34862,
+      "forks": 2629,
+      "contributors": 9,
+      "recentCommits": 0,
+      "trendScore": 0.041,
+      "newScore": 0.101,
+      "contributionScore": 0,
+      "createdAt": "2026-01-28T00:42:34Z",
+      "pushedAt": "2026-06-23T20:08:19Z",
+      "discoverySignals": [
+        "web:new"
+      ]
+    },
+    {
+      "full": "egoist/mygo",
+      "domain": "web",
+      "ecosystem": "Web Libraries",
+      "stars": 8694,
+      "forks": 635,
+      "contributors": 229,
+      "recentCommits": 3858,
+      "trendScore": 0.306,
+      "newScore": 0.445,
+      "contributionScore": 0.159,
+      "createdAt": "2026-09-26T15:21:37Z",
+      "pushedAt": "2026-12-21T13:51:40Z",
+      "discoverySignals": [
+        "web:new"
+      ]
+    },
+    {
+      "full": "nateherkai/scroll-craft",
+      "domain": "web",
+      "ecosystem": "Agent Skills",
+      "stars": 6607,
+      "forks": 929,
+      "contributors": 1,
+      "recentCommits": 1,
+      "trendScore": 0.042,
+      "newScore": 0.382,
+      "contributionScore": 0.009,
+      "createdAt": "2026-08-22T15:25:08Z",
+      "pushedAt": "2026-09-30T13:31:42Z",
+      "discoverySignals": [
+        "web:new"
+      ]
+    },
+    {
+      "full": "DavidHDev/canvas-ui",
+      "domain": "web",
+      "ecosystem": "Component Library",
+      "stars": 6004,
+      "forks": 304,
+      "contributors": 20,
+      "recentCommits": 23,
+      "trendScore": 0.211,
+      "newScore": 0.323,
+      "contributionScore": 0.08,
+      "createdAt": "2026-07-16T13:38:20Z",
+      "pushedAt": "2026-12-02T11:34:59Z",
+      "discoverySignals": [
+        "web:new"
+      ]
+    },
+    {
+      "full": "erkamyaman/unslop-anything",
+      "domain": "web",
+      "ecosystem": "Agent Skills",
+      "stars": 4877,
+      "forks": 418,
+      "contributors": 142,
+      "recentCommits": 1146,
+      "trendScore": 0.297,
+      "newScore": 0.511,
+      "contributionScore": 0.12,
+      "createdAt": "2026-11-09T19:42:33Z",
+      "pushedAt": "2026-12-21T08:58:05Z",
+      "discoverySignals": [
+        "web:new"
+      ]
+    },
+    {
+      "full": "oil-oil/oil-ui",
+      "domain": "web",
+      "ecosystem": "Agent Skills",
+      "stars": 4774,
+      "forks": 282,
+      "contributors": 2,
+      "recentCommits": 140,
+      "trendScore": 0.257,
+      "newScore": 0.439,
+      "contributionScore": 0.096,
+      "createdAt": "2026-09-30T03:55:35Z",
+      "pushedAt": "2026-12-16T09:01:06Z",
+      "discoverySignals": [
+        "web:new"
+      ]
+    },
+    {
+      "full": "goodnight000/api-anything",
+      "domain": "web",
+      "ecosystem": "Agent Tools",
+      "stars": 4599,
+      "forks": 601,
+      "contributors": 18,
+      "recentCommits": 494,
+      "trendScore": 0.271,
+      "newScore": 0.435,
+      "contributionScore": 0.107,
+      "createdAt": "2026-09-27T11:44:26Z",
+      "pushedAt": "2026-12-21T02:10:23Z",
+      "discoverySignals": [
+        "web:new"
+      ]
+    },
+    {
+      "full": "libretro/RetroArch",
+      "domain": "web",
+      "ecosystem": "Libretro",
+      "stars": 14890,
+      "forks": 2435,
+      "contributors": 967,
+      "recentCommits": 9694,
+      "trendScore": 0.303,
+      "newScore": 0.011,
+      "contributionScore": 0.26,
+      "createdAt": "2010-05-27T14:47:40Z",
+      "pushedAt": "2026-12-21T13:45:09Z",
+      "discoverySignals": [
+        "web:active"
+      ]
+    },
+    {
+      "full": "fdw/rofi-rbw",
+      "domain": "web",
+      "ecosystem": "Bitwarden",
+      "stars": 308,
+      "forks": 42,
+      "contributors": 27,
+      "recentCommits": 13,
+      "trendScore": 0.25,
+      "newScore": 0,
+      "contributionScore": 0.101,
+      "createdAt": "2020-06-27T08:11:08Z",
+      "pushedAt": "2026-12-21T13:55:27Z",
+      "discoverySignals": [
+        "web:active"
+      ]
+    },
+    {
+      "full": "apptension/saas-boilerplate",
+      "domain": "web",
+      "ecosystem": "Aws Esc",
+      "stars": 3036,
+      "forks": 437,
+      "contributors": 45,
+      "recentCommits": 53,
+      "trendScore": 0.251,
+      "newScore": 0.002,
+      "contributionScore": 0.102,
+      "createdAt": "2020-04-14T09:31:26Z",
+      "pushedAt": "2026-12-21T13:54:14Z",
+      "discoverySignals": [
+        "web:active"
+      ]
+    },
+    {
+      "full": "tauri-apps/tauri",
+      "domain": "web",
+      "ecosystem": "App Framework",
+      "stars": 113932,
+      "forks": 4314,
+      "contributors": 659,
+      "recentCommits": 294,
+      "trendScore": 0.272,
+      "newScore": 0.091,
+      "contributionScore": 0.125,
+      "createdAt": "2019-07-13T09:09:37Z",
+      "pushedAt": "2026-12-21T13:35:09Z",
+      "discoverySignals": [
+        "web:active",
+        "web:popular"
+      ]
+    },
+    {
+      "full": "Comfy-Org/ComfyUI_frontend",
+      "domain": "ai",
+      "ecosystem": "Generative Ai",
+      "stars": 2169,
+      "forks": 824,
+      "contributors": 258,
+      "recentCommits": 4654,
+      "trendScore": 0.276,
+      "newScore": 0.002,
+      "contributionScore": 0.17,
+      "createdAt": "2024-06-13T00:22:24Z",
+      "pushedAt": "2026-12-21T13:54:50Z",
+      "discoverySignals": [
+        "web:active"
+      ]
+    },
+    {
+      "full": "storytold/artcraft-services",
+      "domain": "web",
+      "ecosystem": "Web Libraries",
+      "stars": 1562,
+      "forks": 1479,
+      "contributors": 63,
+      "recentCommits": 1720,
+      "trendScore": 0.266,
+      "newScore": 0.402,
+      "contributionScore": 0.125,
+      "createdAt": "2026-09-11T12:59:21Z",
+      "pushedAt": "2026-12-21T13:19:57Z",
+      "discoverySignals": [
+        "web:active"
+      ]
+    },
+    {
+      "full": "loaf775/frontend-azure-kit",
+      "domain": "ai",
+      "ecosystem": "Agent Skills",
+      "stars": 290,
+      "forks": 0,
+      "contributors": 1,
+      "recentCommits": 4,
+      "trendScore": 0.351,
+      "newScore": 0.601,
+      "contributionScore": 0.1,
+      "createdAt": "2026-12-21T10:56:36Z",
+      "pushedAt": "2026-12-21T13:01:28Z",
+      "discoverySignals": [
+        "web:active"
+      ]
+    },
+    {
+      "full": "react/react",
+      "domain": "web",
+      "ecosystem": "Declarative",
+      "stars": 251537,
+      "forks": 51977,
+      "contributors": 2034,
+      "recentCommits": 227,
+      "trendScore": 0.334,
+      "newScore": 0.193,
+      "contributionScore": 0.168,
+      "createdAt": "2013-05-24T16:15:54Z",
+      "pushedAt": "2026-12-21T07:38:27Z",
+      "discoverySignals": [
+        "web:popular"
+      ]
+    },
+    {
+      "full": "vuejs/vue",
+      "domain": "web",
+      "ecosystem": "Frontend",
+      "stars": 210602,
+      "forks": 33584,
+      "contributors": 381,
+      "recentCommits": 0,
+      "trendScore": 0.058,
+      "newScore": 0.162,
+      "contributionScore": 0.012,
+      "createdAt": "2013-07-29T03:24:51Z",
+      "pushedAt": "2024-10-10T07:24:15Z",
+      "discoverySignals": [
+        "web:popular"
+      ]
+    },
+    {
+      "full": "vitejs/vite",
+      "domain": "web",
+      "ecosystem": "Build Tool",
+      "stars": 84605,
+      "forks": 9469,
+      "contributors": 1411,
+      "recentCommits": 434,
+      "trendScore": 0.276,
+      "newScore": 0.068,
+      "contributionScore": 0.151,
+      "createdAt": "2020-04-21T05:03:57Z",
+      "pushedAt": "2026-12-21T10:19:37Z",
+      "discoverySignals": [
+        "web:popular"
+      ]
+    },
+    {
+      "full": "typicode/json-server",
+      "domain": "web",
+      "ecosystem": "Fake",
+      "stars": 75751,
+      "forks": 7249,
+      "contributors": 96,
+      "recentCommits": 1,
+      "trendScore": 0.256,
+      "newScore": 0.058,
+      "contributionScore": 0.1,
+      "createdAt": "2013-11-27T13:21:13Z",
+      "pushedAt": "2026-12-18T12:42:03Z",
+      "discoverySignals": [
+        "web:popular"
+      ]
+    },
+    {
+      "full": "thedaviddias/Front-End-Checklist",
+      "domain": "web",
+      "ecosystem": "Ai Agent",
+      "stars": 75065,
+      "forks": 6773,
+      "contributors": 124,
+      "recentCommits": 41,
+      "trendScore": 0.224,
+      "newScore": 0.059,
+      "contributionScore": 0.087,
+      "createdAt": "2017-10-16T10:12:36Z",
+      "pushedAt": "2026-12-06T02:09:53Z",
+      "discoverySignals": [
+        "web:popular"
+      ]
+    },
+    {
+      "full": "opengeos/GeoLibre",
+      "domain": "ai",
+      "ecosystem": "Data Science",
+      "stars": 9376,
+      "forks": 1081,
+      "contributors": 112,
+      "recentCommits": 1096,
+      "trendScore": 0.272,
+      "newScore": 0.252,
+      "contributionScore": 0.118,
+      "createdAt": "2026-05-27T19:34:31Z",
+      "pushedAt": "2026-12-21T09:59:01Z",
+      "discoverySignals": [
+        "cloud:new"
+      ]
+    },
+    {
+      "full": "mizorewww/laya-mlx",
+      "domain": "ai",
+      "ecosystem": "Apple Silicon",
+      "stars": 7161,
+      "forks": 573,
+      "contributors": 6,
+      "recentCommits": 89,
+      "trendScore": 0.252,
+      "newScore": 0.429,
+      "contributionScore": 0.091,
+      "createdAt": "2026-09-19T13:50:26Z",
+      "pushedAt": "2026-12-12T07:28:41Z",
+      "discoverySignals": [
+        "cloud:new"
+      ]
+    },
+    {
+      "full": "KartikLabhshetwar/better-shot",
+      "domain": "cloud",
+      "ecosystem": "Annotation Tool",
+      "stars": 2500,
+      "forks": 154,
+      "contributors": 11,
+      "recentCommits": 31,
+      "trendScore": 0.092,
+      "newScore": 0.034,
+      "contributionScore": 0.036,
+      "createdAt": "2026-01-11T09:39:37Z",
+      "pushedAt": "2026-10-24T18:22:36Z",
+      "discoverySignals": [
+        "cloud:new"
+      ]
+    },
+    {
+      "full": "piomin/claude-ai-spring-boot",
+      "domain": "cloud",
+      "ecosystem": "Docker",
+      "stars": 1487,
+      "forks": 469,
+      "contributors": 6,
+      "recentCommits": 58,
+      "trendScore": 0.234,
+      "newScore": 0.088,
+      "contributionScore": 0.094,
+      "createdAt": "2026-02-16T15:54:47Z",
+      "pushedAt": "2026-12-14T22:18:02Z",
+      "discoverySignals": [
+        "cloud:new"
+      ]
+    },
+    {
+      "full": "xataio/xata",
+      "domain": "cloud",
+      "ecosystem": "Scale To Zero",
+      "stars": 1199,
+      "forks": 68,
+      "contributors": 20,
+      "recentCommits": 182,
+      "trendScore": 0.205,
+      "newScore": 0.175,
+      "contributionScore": 0.084,
+      "createdAt": "2026-04-15T08:49:42Z",
+      "pushedAt": "2026-12-04T13:28:29Z",
+      "discoverySignals": [
+        "cloud:new"
+      ]
+    },
+    {
+      "full": "artokun/comfyui-mcp",
+      "domain": "ai",
+      "ecosystem": "Agent Skills",
+      "stars": 1025,
+      "forks": 166,
+      "contributors": 23,
+      "recentCommits": 120,
+      "trendScore": 0.251,
+      "newScore": 0.086,
+      "contributionScore": 0.102,
+      "createdAt": "2026-02-15T17:08:48Z",
+      "pushedAt": "2026-12-21T09:24:21Z",
+      "discoverySignals": [
+        "cloud:new"
+      ]
+    },
+    {
+      "full": "DsThakurRawat/Backend-from-first-Principle",
+      "domain": "cloud",
+      "ecosystem": "Backend Engineering",
+      "stars": 950,
+      "forks": 190,
+      "contributors": 29,
+      "recentCommits": 96,
+      "trendScore": 0.251,
+      "newScore": 0.249,
+      "contributionScore": 0.102,
+      "createdAt": "2026-06-03T14:38:21Z",
+      "pushedAt": "2026-12-21T02:55:20Z",
+      "discoverySignals": [
+        "cloud:new"
+      ]
+    },
+    {
+      "full": "openabdev/openab",
+      "domain": "cloud",
+      "ecosystem": "Cloud Libraries",
+      "stars": 886,
+      "forks": 221,
+      "contributors": 78,
+      "recentCommits": 101,
+      "trendScore": 0.25,
+      "newScore": 0.156,
+      "contributionScore": 0.103,
+      "createdAt": "2026-04-03T12:15:54Z",
+      "pushedAt": "2026-12-20T23:37:06Z",
+      "discoverySignals": [
+        "cloud:new"
+      ]
+    },
+    {
+      "full": "n8n-io/n8n",
+      "domain": "web",
+      "ecosystem": "Data Flow",
+      "stars": 214848,
+      "forks": 61920,
+      "contributors": 915,
+      "recentCommits": 7854,
+      "trendScore": 0.396,
+      "newScore": 0.171,
+      "contributionScore": 0.234,
+      "createdAt": "2019-06-22T09:24:21Z",
+      "pushedAt": "2026-12-21T13:56:16Z",
+      "discoverySignals": [
+        "cloud:active",
+        "cloud:popular"
+      ]
+    },
+    {
+      "full": "kortix-ai/CompanyOS",
+      "domain": "ai",
+      "ecosystem": "Agent Orchestration",
+      "stars": 20945,
+      "forks": 3490,
+      "contributors": 95,
+      "recentCommits": 5637,
+      "trendScore": 0.292,
+      "newScore": 0.02,
+      "contributionScore": 0.178,
+      "createdAt": "2024-10-05T17:01:01Z",
+      "pushedAt": "2026-12-21T13:55:33Z",
+      "discoverySignals": [
+        "cloud:active"
+      ]
+    },
+    {
+      "full": "SigNoz/signoz",
+      "domain": "devops",
+      "ecosystem": "Ai Observability",
+      "stars": 32872,
+      "forks": 2670,
+      "contributors": 222,
+      "recentCommits": 529,
+      "trendScore": 0.261,
+      "newScore": 0.027,
+      "contributionScore": 0.114,
+      "createdAt": "2021-01-03T12:44:36Z",
+      "pushedAt": "2026-12-21T13:50:54Z",
+      "discoverySignals": [
+        "cloud:active",
+        "cloud:popular"
+      ]
+    },
+    {
+      "full": "meshery/meshery",
+      "domain": "cloud",
+      "ecosystem": "Cloud Native",
+      "stars": 12609,
+      "forks": 4583,
+      "contributors": 2689,
+      "recentCommits": 10021,
+      "trendScore": 0.308,
+      "newScore": 0.01,
+      "contributionScore": 0.32,
+      "createdAt": "2018-11-14T13:41:00Z",
+      "pushedAt": "2026-12-21T13:47:35Z",
+      "discoverySignals": [
+        "cloud:active"
+      ]
+    },
+    {
+      "full": "axpdev-lab/aeroftp",
+      "domain": "web",
+      "ecosystem": "Cloud Storage",
+      "stars": 324,
+      "forks": 23,
+      "contributors": 6,
+      "recentCommits": 705,
+      "trendScore": 0.254,
+      "newScore": 0,
+      "contributionScore": 0.109,
+      "createdAt": "2025-12-19T15:12:50Z",
+      "pushedAt": "2026-12-21T13:08:38Z",
+      "discoverySignals": [
+        "cloud:active"
+      ]
+    },
+    {
+      "full": "rootsongjc/awesome-cloud-native",
+      "domain": "cloud",
+      "ecosystem": "Awesome List",
+      "stars": 2557,
+      "forks": 470,
+      "contributors": 116,
+      "recentCommits": 116,
+      "trendScore": 0.251,
+      "newScore": 0.002,
+      "contributionScore": 0.105,
+      "createdAt": "2017-07-15T13:50:48Z",
+      "pushedAt": "2026-12-21T13:12:17Z",
+      "discoverySignals": [
+        "cloud:active"
+      ]
+    },
+    {
+      "full": "yugabyte/yugabyte-db",
+      "domain": "cloud",
+      "ecosystem": "Cloud Native",
+      "stars": 10705,
+      "forks": 1430,
+      "contributors": 1243,
+      "recentCommits": 2659,
+      "trendScore": 0.266,
+      "newScore": 0.008,
+      "contributionScore": 0.175,
+      "createdAt": "2017-10-05T21:56:00Z",
+      "pushedAt": "2026-12-21T13:49:55Z",
+      "discoverySignals": [
+        "cloud:active"
+      ]
+    },
+    {
+      "full": "orioledb/orioledb",
+      "domain": "databases",
+      "ecosystem": "Postgresql Extension",
+      "stars": 4339,
+      "forks": 201,
+      "contributors": 54,
+      "recentCommits": 346,
+      "trendScore": 0.253,
+      "newScore": 0.004,
+      "contributionScore": 0.106,
+      "createdAt": "2021-11-28T22:57:49Z",
+      "pushedAt": "2026-12-21T13:55:32Z",
+      "discoverySignals": [
+        "cloud:active"
+      ]
+    },
+    {
+      "full": "traefik/traefik",
+      "domain": "cloud",
+      "ecosystem": "Ingress Nginx",
+      "stars": 66065,
+      "forks": 6390,
+      "contributors": 1173,
+      "recentCommits": 215,
+      "trendScore": 0.265,
+      "newScore": 0.051,
+      "contributionScore": 0.141,
+      "createdAt": "2015-09-13T19:04:02Z",
+      "pushedAt": "2026-12-21T13:52:27Z",
+      "discoverySignals": [
+        "cloud:popular"
+      ]
+    },
+    {
+      "full": "milvus-io/milvus",
+      "domain": "ai",
+      "ecosystem": "Cloud Native",
+      "stars": 46921,
+      "forks": 4381,
+      "contributors": 433,
+      "recentCommits": 1190,
+      "trendScore": 0.268,
+      "newScore": 0.037,
+      "contributionScore": 0.13,
+      "createdAt": "2019-09-16T06:43:43Z",
+      "pushedAt": "2026-12-21T13:46:42Z",
+      "discoverySignals": [
+        "cloud:popular"
+      ]
+    },
+    {
+      "full": "alibaba/nacos",
+      "domain": "cloud",
+      "ecosystem": "A2a Registry",
+      "stars": 33590,
+      "forks": 13277,
+      "contributors": 576,
+      "recentCommits": 106,
+      "trendScore": 0.271,
+      "newScore": 0.026,
+      "contributionScore": 0.12,
+      "createdAt": "2018-06-15T06:49:27Z",
+      "pushedAt": "2026-12-21T12:10:03Z",
+      "discoverySignals": [
+        "cloud:popular"
+      ]
+    },
+    {
+      "full": "zeromicro/go-zero",
+      "domain": "web",
+      "ecosystem": "Ai Native",
+      "stars": 33479,
+      "forks": 4340,
+      "contributors": 369,
+      "recentCommits": 113,
+      "trendScore": 0.261,
+      "newScore": 0.027,
+      "contributionScore": 0.113,
+      "createdAt": "2020-08-07T15:37:57Z",
+      "pushedAt": "2026-12-21T12:36:01Z",
+      "discoverySignals": [
+        "cloud:popular"
+      ]
+    },
+    {
+      "full": "cockroachdb/cockroach",
+      "domain": "databases",
+      "ecosystem": "Distributed Database",
+      "stars": 32693,
+      "forks": 4202,
+      "contributors": 1124,
+      "recentCommits": 2,
+      "trendScore": 0.247,
+      "newScore": 0.025,
+      "contributionScore": 0.132,
+      "createdAt": "2014-02-06T00:18:47Z",
+      "pushedAt": "2026-12-17T19:10:53Z",
+      "discoverySignals": [
+        "cloud:popular"
+      ]
+    },
+    {
+      "full": "libracoder/kiri",
+      "domain": "cloud",
+      "ecosystem": "Containers",
+      "stars": 18610,
+      "forks": 929,
+      "contributors": 59,
+      "recentCommits": 664,
+      "trendScore": 0.387,
+      "newScore": 0.556,
+      "contributionScore": 0.111,
+      "createdAt": "2026-11-02T16:11:30Z",
+      "pushedAt": "2026-12-21T10:34:23Z",
+      "discoverySignals": [
+        "cloud:new"
+      ]
+    },
+    {
+      "full": "Agents365-ai/drawio-skill",
+      "domain": "cloud",
+      "ecosystem": "Agent Skills",
+      "stars": 11357,
+      "forks": 780,
+      "contributors": 26,
+      "recentCommits": 34,
+      "trendScore": 0.256,
+      "newScore": 0.124,
+      "contributionScore": 0.098,
+      "createdAt": "2026-03-03T16:54:59Z",
+      "pushedAt": "2026-12-18T14:35:29Z",
+      "discoverySignals": [
+        "cloud:new"
+      ]
+    },
+    {
+      "full": "Dicklesworthstone/destructive_command_guard",
+      "domain": "cloud",
+      "ecosystem": "Ai Agents",
+      "stars": 6455,
+      "forks": 276,
+      "contributors": 6,
+      "recentCommits": 724,
+      "trendScore": 0.259,
+      "newScore": 0.034,
+      "contributionScore": 0.109,
+      "createdAt": "2026-01-07T22:27:34Z",
+      "pushedAt": "2026-12-21T03:15:56Z",
+      "discoverySignals": [
+        "cloud:new"
+      ]
+    },
+    {
+      "full": "iflytek/skillhub",
+      "domain": "cloud",
+      "ecosystem": "Agent Framework",
+      "stars": 5594,
+      "forks": 787,
+      "contributors": 62,
+      "recentCommits": 666,
+      "trendScore": 0.254,
+      "newScore": 0.128,
+      "contributionScore": 0.108,
+      "createdAt": "2026-03-11T12:17:05Z",
+      "pushedAt": "2026-12-19T02:50:34Z",
+      "discoverySignals": [
+        "cloud:new"
+      ]
+    },
+    {
+      "full": "skyhook-io/radar",
+      "domain": "cloud",
+      "ecosystem": "Ai Agents",
+      "stars": 4506,
+      "forks": 299,
+      "contributors": 96,
+      "recentCommits": 1138,
+      "trendScore": 0.261,
+      "newScore": 0.05,
+      "contributionScore": 0.118,
+      "createdAt": "2026-01-20T00:09:40Z",
+      "pushedAt": "2026-12-21T13:54:16Z",
+      "discoverySignals": [
+        "cloud:new"
+      ]
+    },
+    {
+      "full": "nklmilojevic/sofka",
+      "domain": "cloud",
+      "ecosystem": "K9s Alternative",
+      "stars": 2083,
+      "forks": 93,
+      "contributors": 31,
+      "recentCommits": 335,
+      "trendScore": 0.254,
+      "newScore": 0.293,
+      "contributionScore": 0.105,
+      "createdAt": "2026-07-01T12:31:02Z",
+      "pushedAt": "2026-12-20T20:05:02Z",
+      "discoverySignals": [
+        "cloud:new",
+        "devops:new"
+      ]
+    },
+    {
+      "full": "BetterDB-inc/monitor",
+      "domain": "devops",
+      "ecosystem": "Anomaly Detection",
+      "stars": 2007,
+      "forks": 87,
+      "contributors": 15,
+      "recentCommits": 333,
+      "trendScore": 0.254,
+      "newScore": 0.015,
+      "contributionScore": 0.105,
+      "createdAt": "2025-12-29T16:47:38Z",
+      "pushedAt": "2026-12-21T13:47:45Z",
+      "discoverySignals": [
+        "cloud:new"
+      ]
+    },
+    {
+      "full": "Yuan-lab-LLM/ClawManager",
+      "domain": "cloud",
+      "ecosystem": "Hermes",
+      "stars": 1876,
+      "forks": 161,
+      "contributors": 19,
+      "recentCommits": 26,
+      "trendScore": 0.252,
+      "newScore": 0.136,
+      "contributionScore": 0.101,
+      "createdAt": "2026-03-20T10:43:22Z",
+      "pushedAt": "2026-12-21T07:46:47Z",
+      "discoverySignals": [
+        "cloud:new"
+      ]
+    },
+    {
+      "full": "ClickHouse/ClickStack",
+      "domain": "web",
+      "ecosystem": "Application Monitoring",
+      "stars": 10162,
+      "forks": 548,
+      "contributors": 129,
+      "recentCommits": 520,
+      "trendScore": 0.256,
+      "newScore": 0.009,
+      "contributionScore": 0.111,
+      "createdAt": "2023-09-13T00:46:19Z",
+      "pushedAt": "2026-12-21T13:56:28Z",
+      "discoverySignals": [
+        "cloud:active"
+      ]
+    },
+    {
+      "full": "kubernetes-sigs/kubespray",
+      "domain": "cloud",
+      "ecosystem": "Bare Metal",
+      "stars": 18907,
+      "forks": 6943,
+      "contributors": 1421,
+      "recentCommits": 152,
+      "trendScore": 0.261,
+      "newScore": 0.015,
+      "contributionScore": 0.148,
+      "createdAt": "2015-10-03T20:18:11Z",
+      "pushedAt": "2026-12-21T13:48:02Z",
+      "discoverySignals": [
+        "cloud:active"
+      ]
+    },
+    {
+      "full": "stackrox/stackrox",
+      "domain": "cloud",
+      "ecosystem": "Containers",
+      "stars": 1315,
+      "forks": 211,
+      "contributors": 160,
+      "recentCommits": 1012,
+      "trendScore": 0.256,
+      "newScore": 0.001,
+      "contributionScore": 0.119,
+      "createdAt": "2021-12-01T23:24:26Z",
+      "pushedAt": "2026-12-21T13:47:03Z",
+      "discoverySignals": [
+        "cloud:active"
+      ]
+    },
+    {
+      "full": "rcourtman/Pulse",
+      "domain": "cloud",
+      "ecosystem": "Docker Monitoring",
+      "stars": 7384,
+      "forks": 301,
+      "contributors": 23,
+      "recentCommits": 13504,
+      "trendScore": 0.323,
+      "newScore": 0.007,
+      "contributionScore": 0.28,
+      "createdAt": "2025-02-14T15:36:13Z",
+      "pushedAt": "2026-12-21T13:53:05Z",
+      "discoverySignals": [
+        "cloud:active"
+      ]
+    },
+    {
+      "full": "DataDog/datadog-operator",
+      "domain": "cloud",
+      "ecosystem": "Datadog Agent",
+      "stars": 388,
+      "forks": 160,
+      "contributors": 175,
+      "recentCommits": 254,
+      "trendScore": 0.252,
+      "newScore": 0,
+      "contributionScore": 0.109,
+      "createdAt": "2019-11-19T15:41:02Z",
+      "pushedAt": "2026-12-21T13:54:01Z",
+      "discoverySignals": [
+        "cloud:active"
+      ]
+    },
+    {
+      "full": "nebius/soperator",
+      "domain": "ai",
+      "ecosystem": "High Performance Computing",
+      "stars": 483,
+      "forks": 70,
+      "contributors": 57,
+      "recentCommits": 476,
+      "trendScore": 0.253,
+      "newScore": 0,
+      "contributionScore": 0.108,
+      "createdAt": "2024-06-04T13:43:58Z",
+      "pushedAt": "2026-12-21T13:39:13Z",
+      "discoverySignals": [
+        "cloud:active"
+      ]
+    },
+    {
+      "full": "k8s-operatorhub/community-operators",
+      "domain": "cloud",
+      "ecosystem": "Cloud Libraries",
+      "stars": 275,
+      "forks": 808,
+      "contributors": 1128,
+      "recentCommits": 906,
+      "trendScore": 0.256,
+      "newScore": 0,
+      "contributionScore": 0.148,
+      "createdAt": "2021-06-23T09:23:18Z",
+      "pushedAt": "2026-12-21T13:37:12Z",
+      "discoverySignals": [
+        "cloud:active"
+      ]
+    },
+    {
+      "full": "bregman-arie/devops-exercises",
+      "domain": "cloud",
+      "ecosystem": "Interview Questions",
+      "stars": 87195,
+      "forks": 20737,
+      "contributors": 220,
+      "recentCommits": 0,
+      "trendScore": 0.038,
+      "newScore": 0.07,
+      "contributionScore": 0.007,
+      "createdAt": "2019-10-03T17:31:21Z",
+      "pushedAt": "2025-12-27T14:22:30Z",
+      "discoverySignals": [
+        "cloud:popular",
+        "devops:popular"
+      ]
+    },
+    {
+      "full": "netdata/netdata",
+      "domain": "devops",
+      "ecosystem": "Anomaly Detection",
+      "stars": 81974,
+      "forks": 6774,
+      "contributors": 703,
+      "recentCommits": 1519,
+      "trendScore": 0.272,
+      "newScore": 0.063,
+      "contributionScore": 0.143,
+      "createdAt": "2013-06-17T18:39:10Z",
+      "pushedAt": "2026-12-21T13:51:43Z",
+      "discoverySignals": [
+        "cloud:popular",
+        "devops:active",
+        "devops:popular"
+      ]
+    },
+    {
+      "full": "etcd-io/etcd",
+      "domain": "cloud",
+      "ecosystem": "Distributed Database",
+      "stars": 52789,
+      "forks": 10681,
+      "contributors": 1241,
+      "recentCommits": 300,
+      "trendScore": 0.261,
+      "newScore": 0.04,
+      "contributionScore": 0.141,
+      "createdAt": "2013-07-06T21:57:21Z",
+      "pushedAt": "2026-12-18T14:08:26Z",
+      "discoverySignals": [
+        "cloud:popular"
+      ]
+    },
+    {
+      "full": "kelseyhightower/kubernetes-the-hard-way",
+      "domain": "cloud",
+      "ecosystem": "Cloud Libraries",
+      "stars": 51026,
+      "forks": 15989,
+      "contributors": 61,
+      "recentCommits": 0,
+      "trendScore": 0.025,
+      "newScore": 0.04,
+      "contributionScore": 0.002,
+      "createdAt": "2016-07-07T14:15:27Z",
+      "pushedAt": "2025-04-10T06:11:47Z",
+      "discoverySignals": [
+        "cloud:popular"
+      ]
+    },
+    {
+      "full": "GitHubDaily/GitHubDaily",
+      "domain": "web",
+      "ecosystem": "Algorithms And Data Structures",
+      "stars": 48753,
+      "forks": 4721,
+      "contributors": 6,
+      "recentCommits": 0,
+      "trendScore": 0.012,
+      "newScore": 0.039,
+      "contributionScore": 0,
+      "createdAt": "2018-12-30T13:56:58Z",
+      "pushedAt": "2025-12-31T18:59:20Z",
+      "discoverySignals": [
+        "cloud:popular"
+      ]
+    },
+    {
+      "full": "gogs/gogs",
+      "domain": "cloud",
+      "ecosystem": "Agent Orchestration",
+      "stars": 48055,
+      "forks": 5079,
+      "contributors": 583,
+      "recentCommits": 227,
+      "trendScore": 0.249,
+      "newScore": 0.037,
+      "contributionScore": 0.117,
+      "createdAt": "2014-02-12T01:57:08Z",
+      "pushedAt": "2026-12-17T04:55:09Z",
+      "discoverySignals": [
+        "cloud:popular"
+      ]
+    },
+    {
+      "full": "zhaoxuya520/MeshLAN",
+      "domain": "cloud",
+      "ecosystem": "Mesh Network",
+      "stars": 256,
+      "forks": 44,
+      "contributors": 1,
+      "recentCommits": 0,
+      "trendScore": 0.001,
+      "newScore": 0.368,
+      "contributionScore": 0,
+      "createdAt": "2026-08-22T10:30:10Z",
+      "pushedAt": "2026-08-30T21:11:01Z",
+      "discoverySignals": [
+        "cloud:new"
+      ]
+    },
+    {
+      "full": "getknit/knit",
+      "domain": "cloud",
+      "ecosystem": "Bluetooth Le",
+      "stars": 229,
+      "forks": 27,
+      "contributors": 7,
+      "recentCommits": 1195,
+      "trendScore": 0.257,
+      "newScore": 0.316,
+      "contributionScore": 0.116,
+      "createdAt": "2026-07-19T05:36:22Z",
+      "pushedAt": "2026-12-21T13:00:13Z",
+      "discoverySignals": [
+        "cloud:new"
+      ]
+    },
+    {
+      "full": "calabinet/calabi",
+      "domain": "cloud",
+      "ecosystem": "Developer Tools",
+      "stars": 110,
+      "forks": 6,
+      "contributors": 1,
+      "recentCommits": 52,
+      "trendScore": 0.222,
+      "newScore": 0.262,
+      "contributionScore": 0.089,
+      "createdAt": "2026-06-13T11:10:21Z",
+      "pushedAt": "2026-12-11T06:52:08Z",
+      "discoverySignals": [
+        "cloud:new"
+      ]
+    },
+    {
+      "full": "thatSFguy/reticulum-mobile-app",
+      "domain": "cloud",
+      "ecosystem": "Encrypted Messaging",
+      "stars": 65,
+      "forks": 8,
+      "contributors": 3,
+      "recentCommits": 87,
+      "trendScore": 0.243,
+      "newScore": 0.169,
+      "contributionScore": 0.098,
+      "createdAt": "2026-04-12T09:49:01Z",
+      "pushedAt": "2026-12-18T18:34:38Z",
+      "discoverySignals": [
+        "cloud:new"
+      ]
+    },
+    {
+      "full": "NSL-SH/mesh-router-root",
+      "domain": "cloud",
+      "ecosystem": "Self Hosted",
+      "stars": 57,
+      "forks": 6,
+      "contributors": 3,
+      "recentCommits": 55,
+      "trendScore": 0.242,
+      "newScore": 0.055,
+      "contributionScore": 0.097,
+      "createdAt": "2026-01-26T18:14:18Z",
+      "pushedAt": "2026-12-18T11:07:26Z",
+      "discoverySignals": [
+        "cloud:new"
+      ]
+    },
+    {
+      "full": "kumahq/kuma",
+      "domain": "cloud",
+      "ecosystem": "Cloud Native",
+      "stars": 4026,
+      "forks": 386,
+      "contributors": 135,
+      "recentCommits": 475,
+      "trendScore": 0.253,
+      "newScore": 0.003,
+      "contributionScore": 0.111,
+      "createdAt": "2019-03-13T13:20:13Z",
+      "pushedAt": "2026-12-21T13:03:34Z",
+      "discoverySignals": [
+        "cloud:active",
+        "cloud:popular"
+      ]
+    },
+    {
+      "full": "ardatan/graphql-mesh",
+      "domain": "web",
+      "ecosystem": "Grpc Gateway",
+      "stars": 3516,
+      "forks": 362,
+      "contributors": 156,
+      "recentCommits": 497,
+      "trendScore": 0.251,
+      "newScore": 0.003,
+      "contributionScore": 0.111,
+      "createdAt": "2020-01-13T13:06:15Z",
+      "pushedAt": "2026-12-20T19:15:25Z",
+      "discoverySignals": [
+        "cloud:active",
+        "cloud:popular"
+      ]
+    },
+    {
+      "full": "linkerd/linkerd2",
+      "domain": "cloud",
+      "ecosystem": "Cloud Native",
+      "stars": 11565,
+      "forks": 1416,
+      "contributors": 414,
+      "recentCommits": 113,
+      "trendScore": 0.253,
+      "newScore": 0.009,
+      "contributionScore": 0.115,
+      "createdAt": "2017-12-04T23:16:56Z",
+      "pushedAt": "2026-12-21T11:37:27Z",
+      "discoverySignals": [
+        "cloud:active",
+        "cloud:popular"
+      ]
+    },
+    {
+      "full": "linkerd/linkerd2-proxy",
+      "domain": "cloud",
+      "ecosystem": "Service Mesh",
+      "stars": 2155,
+      "forks": 310,
+      "contributors": 74,
+      "recentCommits": 46,
+      "trendScore": 0.25,
+      "newScore": 0.002,
+      "contributionScore": 0.103,
+      "createdAt": "2018-07-07T22:40:57Z",
+      "pushedAt": "2026-12-21T10:02:39Z",
+      "discoverySignals": [
+        "cloud:active"
+      ]
+    },
+    {
+      "full": "kiali/kiali",
+      "domain": "cloud",
+      "ecosystem": "Service Mesh",
+      "stars": 3654,
+      "forks": 581,
+      "contributors": 163,
+      "recentCommits": 177,
+      "trendScore": 0.252,
+      "newScore": 0.003,
+      "contributionScore": 0.108,
+      "createdAt": "2018-02-04T12:11:57Z",
+      "pushedAt": "2026-12-21T13:26:29Z",
+      "discoverySignals": [
+        "cloud:active",
+        "cloud:popular"
+      ]
+    },
+    {
+      "full": "hashicorp/consul-k8s",
+      "domain": "cloud",
+      "ecosystem": "Gateway Api",
+      "stars": 708,
+      "forks": 350,
+      "contributors": 216,
+      "recentCommits": 46,
+      "trendScore": 0.25,
+      "newScore": 0.001,
+      "contributionScore": 0.107,
+      "createdAt": "2018-07-03T16:43:37Z",
+      "pushedAt": "2026-12-21T07:55:06Z",
+      "discoverySignals": [
+        "cloud:active"
+      ]
+    },
+    {
+      "full": "merbridge/merbridge",
+      "domain": "cloud",
+      "ecosystem": "Service Mesh",
+      "stars": 805,
+      "forks": 97,
+      "contributors": 26,
+      "recentCommits": 1,
+      "trendScore": 0.232,
+      "newScore": 0.001,
+      "contributionScore": 0.094,
+      "createdAt": "2022-01-12T02:34:12Z",
+      "pushedAt": "2026-12-15T03:21:57Z",
+      "discoverySignals": [
+        "cloud:active"
+      ]
+    },
+    {
+      "full": "floci-io/floci",
+      "domain": "cloud",
+      "ecosystem": "Aws Emulation",
+      "stars": 32646,
+      "forks": 3676,
+      "contributors": 462,
+      "recentCommits": 5205,
+      "trendScore": 0.318,
+      "newScore": 0.131,
+      "contributionScore": 0.184,
+      "createdAt": "2026-02-18T02:28:29Z",
+      "pushedAt": "2026-12-21T13:45:02Z",
+      "discoverySignals": [
+        "devops:new",
+        "devops:active"
+      ]
+    },
+    {
+      "full": "Tracer-Cloud/opensre",
+      "domain": "devops",
+      "ecosystem": "Ci Cd",
+      "stars": 18450,
+      "forks": 2325,
+      "contributors": 376,
+      "recentCommits": 514,
+      "trendScore": 0.273,
+      "newScore": 0.057,
+      "contributionScore": 0.118,
+      "createdAt": "2026-01-13T00:04:47Z",
+      "pushedAt": "2026-12-21T01:09:50Z",
+      "discoverySignals": [
+        "devops:new"
+      ]
+    },
+    {
+      "full": "rorkai/App-Store-Connect-CLI",
+      "domain": "devops",
+      "ecosystem": "App Store Connect",
+      "stars": 8688,
+      "forks": 767,
+      "contributors": 440,
+      "recentCommits": 9059,
+      "trendScore": 0.306,
+      "newScore": 0.056,
+      "contributionScore": 0.235,
+      "createdAt": "2026-01-20T11:17:23Z",
+      "pushedAt": "2026-12-21T13:02:41Z",
+      "discoverySignals": [
+        "devops:new"
+      ]
+    },
+    {
+      "full": "AlexAnys/awesome-openclaw-usecases-zh",
+      "domain": "ai",
+      "ecosystem": "Ai Agent",
+      "stars": 4459,
+      "forks": 469,
+      "contributors": 3,
+      "recentCommits": 0,
+      "trendScore": 0.006,
+      "newScore": 0.102,
+      "contributionScore": 0,
+      "createdAt": "2026-02-23T02:20:51Z",
+      "pushedAt": "2026-07-12T10:14:25Z",
+      "discoverySignals": [
+        "devops:new"
+      ]
+    },
+    {
+      "full": "grape-dev/grape",
+      "domain": "ai",
+      "ecosystem": "AI Libraries",
+      "stars": 3280,
+      "forks": 27,
+      "contributors": 129,
+      "recentCommits": 630,
+      "trendScore": 0.262,
+      "newScore": 0.381,
+      "contributionScore": 0.112,
+      "createdAt": "2026-08-26T07:03:04Z",
+      "pushedAt": "2026-12-21T07:42:00Z",
+      "discoverySignals": [
+        "devops:new"
+      ]
+    },
+    {
+      "full": "openocta/openocta",
+      "domain": "devops",
+      "ecosystem": "Aiops Agent",
+      "stars": 3253,
+      "forks": 408,
+      "contributors": 12,
+      "recentCommits": 0,
+      "trendScore": 0.004,
+      "newScore": 0.105,
+      "contributionScore": 0,
+      "createdAt": "2026-02-26T09:12:26Z",
+      "pushedAt": "2026-09-16T07:28:57Z",
+      "discoverySignals": [
+        "devops:new"
+      ]
+    },
+    {
+      "full": "antonbabenko/terraform-skill",
+      "domain": "devops",
+      "ecosystem": "Agent Skills",
+      "stars": 2544,
+      "forks": 234,
+      "contributors": 8,
+      "recentCommits": 9,
+      "trendScore": 0.164,
+      "newScore": 0.041,
+      "contributionScore": 0.065,
+      "createdAt": "2026-01-15T18:26:37Z",
+      "pushedAt": "2026-11-19T12:30:08Z",
+      "discoverySignals": [
+        "devops:new"
+      ]
+    },
+    {
+      "full": "metalbear-co/mirrord",
+      "domain": "cloud",
+      "ecosystem": "Agent Skills",
+      "stars": 5468,
+      "forks": 230,
+      "contributors": 79,
+      "recentCommits": 1016,
+      "trendScore": 0.257,
+      "newScore": 0.005,
+      "contributionScore": 0.116,
+      "createdAt": "2022-02-01T16:42:30Z",
+      "pushedAt": "2026-12-21T13:57:53Z",
+      "discoverySignals": [
+        "devops:active"
+      ]
+    },
+    {
+      "full": "semaphoreui/semaphore",
+      "domain": "devops",
+      "ecosystem": "Docker Ui",
+      "stars": 14591,
+      "forks": 1370,
+      "contributors": 227,
+      "recentCommits": 970,
+      "trendScore": 0.258,
+      "newScore": 0.011,
+      "contributionScore": 0.12,
+      "createdAt": "2014-08-23T22:43:31Z",
+      "pushedAt": "2026-12-21T13:29:04Z",
+      "discoverySignals": [
+        "devops:active"
+      ]
+    },
+    {
+      "full": "dagger/dagger",
+      "domain": "devops",
+      "ecosystem": "Ci Cd",
+      "stars": 16735,
+      "forks": 979,
+      "contributors": 338,
+      "recentCommits": 5450,
+      "trendScore": 0.281,
+      "newScore": 0.013,
+      "contributionScore": 0.183,
+      "createdAt": "2019-11-20T01:31:51Z",
+      "pushedAt": "2026-12-21T13:50:37Z",
+      "discoverySignals": [
+        "devops:active"
+      ]
+    },
+    {
+      "full": "pipe-cd/pipecd",
+      "domain": "devops",
+      "ecosystem": "Ci Cd",
+      "stars": 1385,
+      "forks": 424,
+      "contributors": 195,
+      "recentCommits": 190,
+      "trendScore": 0.252,
+      "newScore": 0.001,
+      "contributionScore": 0.109,
+      "createdAt": "2020-06-12T05:19:20Z",
+      "pushedAt": "2026-12-21T13:17:51Z",
+      "discoverySignals": [
+        "devops:active"
+      ]
+    },
+    {
+      "full": "kestra-io/kestra",
+      "domain": "devops",
+      "ecosystem": "Ai Agents",
+      "stars": 30557,
+      "forks": 3560,
+      "contributors": 939,
+      "recentCommits": 2656,
+      "trendScore": 0.272,
+      "newScore": 0.024,
+      "contributionScore": 0.166,
+      "createdAt": "2019-08-24T13:56:15Z",
+      "pushedAt": "2026-12-21T13:35:48Z",
+      "discoverySignals": [
+        "devops:active"
+      ]
+    },
+    {
+      "full": "go-gitea/gitea",
+      "domain": "web",
+      "ecosystem": "Docker Registry V2",
+      "stars": 59735,
+      "forks": 7539,
+      "contributors": 1968,
+      "recentCommits": 1314,
+      "trendScore": 0.272,
+      "newScore": 0.047,
+      "contributionScore": 0.181,
+      "createdAt": "2016-11-01T02:13:26Z",
+      "pushedAt": "2026-12-21T13:10:50Z",
+      "discoverySignals": [
+        "devops:active",
+        "devops:popular"
+      ]
+    },
+    {
+      "full": "trimstray/the-book-of-secret-knowledge",
+      "domain": "devops",
+      "ecosystem": "Awesome List",
+      "stars": 267697,
+      "forks": 15175,
+      "contributors": 108,
+      "recentCommits": 0,
+      "trendScore": 0.049,
+      "newScore": 0.211,
+      "contributionScore": 0.003,
+      "createdAt": "2018-06-23T10:43:14Z",
+      "pushedAt": "2024-11-19T14:00:38Z",
+      "discoverySignals": [
+        "devops:popular"
+      ]
+    },
+    {
+      "full": "ripienaar/free-for-dev",
+      "domain": "devops",
+      "ecosystem": "Awesome List",
+      "stars": 146214,
+      "forks": 15923,
+      "contributors": 2476,
+      "recentCommits": 305,
+      "trendScore": 0.283,
+      "newScore": 0.113,
+      "contributionScore": 0.184,
+      "createdAt": "2015-03-18T21:06:26Z",
+      "pushedAt": "2026-12-21T09:26:07Z",
+      "discoverySignals": [
+        "devops:popular"
+      ]
+    },
+    {
+      "full": "binhnguyennus/awesome-scalability",
+      "domain": "ai",
+      "ecosystem": "Awesome List",
+      "stars": 76676,
+      "forks": 7251,
+      "contributors": 29,
+      "recentCommits": 0,
+      "trendScore": 0.017,
+      "newScore": 0.06,
+      "contributionScore": 0.001,
+      "createdAt": "2017-12-27T03:46:40Z",
+      "pushedAt": "2026-01-04T03:51:47Z",
+      "discoverySignals": [
+        "devops:popular"
+      ]
+    },
+    {
+      "full": "nektos/act",
+      "domain": "devops",
+      "ecosystem": "Github Actions",
+      "stars": 72982,
+      "forks": 2150,
+      "contributors": 217,
+      "recentCommits": 80,
+      "trendScore": 0.205,
+      "newScore": 0.058,
+      "contributionScore": 0.085,
+      "createdAt": "2019-01-02T19:53:43Z",
+      "pushedAt": "2026-12-01T02:15:42Z",
+      "discoverySignals": [
+        "devops:popular"
+      ]
+    },
+    {
+      "full": "getsentry/sentry",
+      "domain": "devops",
+      "ecosystem": "Crash Reporting",
+      "stars": 46017,
+      "forks": 5019,
+      "contributors": 1145,
+      "recentCommits": 9579,
+      "trendScore": 0.308,
+      "newScore": 0.035,
+      "contributionScore": 0.264,
+      "createdAt": "2010-08-30T22:06:41Z",
+      "pushedAt": "2026-12-21T13:58:48Z",
+      "discoverySignals": [
+        "devops:popular"
+      ]
+    },
+    {
+      "full": "DegenerateUSER/Oasis",
+      "domain": "devops",
+      "ecosystem": "Cloud Infrastructure",
+      "stars": 210,
+      "forks": 13,
+      "contributors": 1,
+      "recentCommits": 1,
+      "trendScore": 0.248,
+      "newScore": 0.291,
+      "contributionScore": 0.099,
+      "createdAt": "2026-07-02T10:11:36Z",
+      "pushedAt": "2026-12-20T15:21:55Z",
+      "discoverySignals": [
+        "devops:new"
+      ]
+    },
+    {
+      "full": "SivaSaiKrishnaSuryadevara/devops-infra-toolkit",
+      "domain": "devops",
+      "ecosystem": "DevOps Libraries",
+      "stars": 100,
+      "forks": 94,
+      "contributors": 1,
+      "recentCommits": 2,
+      "trendScore": 0.092,
+      "newScore": 0.328,
+      "contributionScore": 0.037,
+      "createdAt": "2026-07-26T21:28:18Z",
+      "pushedAt": "2026-10-25T18:04:28Z",
+      "discoverySignals": [
+        "devops:new"
+      ]
+    },
+    {
+      "full": "ops0-ai/oxid",
+      "domain": "devops",
+      "ecosystem": "Ai Agents",
+      "stars": 78,
+      "forks": 5,
+      "contributors": 4,
+      "recentCommits": 447,
+      "trendScore": 0.252,
+      "newScore": 0.085,
+      "contributionScore": 0.106,
+      "createdAt": "2026-02-15T17:18:10Z",
+      "pushedAt": "2026-12-21T07:19:32Z",
+      "discoverySignals": [
+        "devops:new"
+      ]
+    },
+    {
+      "full": "nutcas3/the-engine",
+      "domain": "cloud",
+      "ecosystem": "Cloud Management",
+      "stars": 76,
+      "forks": 20,
+      "contributors": 2,
+      "recentCommits": 0,
+      "trendScore": 0,
+      "newScore": 0.193,
+      "contributionScore": 0,
+      "createdAt": "2026-04-28T17:30:34Z",
+      "pushedAt": "2026-07-20T09:20:16Z",
+      "discoverySignals": [
+        "devops:new"
+      ]
+    },
+    {
+      "full": "nozomi-koborinai/terradart",
+      "domain": "cloud",
+      "ecosystem": "Full Stack",
+      "stars": 55,
+      "forks": 1,
+      "contributors": 3,
+      "recentCommits": 350,
+      "trendScore": 0.25,
+      "newScore": 0.209,
+      "contributionScore": 0.104,
+      "createdAt": "2026-05-09T06:49:06Z",
+      "pushedAt": "2026-12-21T01:20:27Z",
+      "discoverySignals": [
+        "devops:new"
+      ]
+    },
+    {
+      "full": "R0kshan/cairn",
+      "domain": "devops",
+      "ecosystem": "Diagramming Tool",
+      "stars": 52,
+      "forks": 4,
+      "contributors": 3,
+      "recentCommits": 46,
+      "trendScore": 0.25,
+      "newScore": 0.31,
+      "contributionScore": 0.101,
+      "createdAt": "2026-07-14T22:41:39Z",
+      "pushedAt": "2026-12-21T11:36:24Z",
+      "discoverySignals": [
+        "devops:new"
+      ]
+    },
+    {
+      "full": "anomalyco/thermite",
+      "domain": "devops",
+      "ecosystem": "DevOps Libraries",
+      "stars": 51,
+      "forks": 2,
+      "contributors": 1,
+      "recentCommits": 14,
+      "trendScore": 0.251,
+      "newScore": 0.538,
+      "contributionScore": 0.1,
+      "createdAt": "2026-12-13T00:15:33Z",
+      "pushedAt": "2026-12-21T06:07:25Z",
+      "discoverySignals": [
+        "devops:new"
+      ]
+    },
+    {
+      "full": "pulumi/pulumi",
+      "domain": "cloud",
+      "ecosystem": "Cloud Computing",
+      "stars": 26018,
+      "forks": 1556,
+      "contributors": 432,
+      "recentCommits": 935,
+      "trendScore": 0.259,
+      "newScore": 0.02,
+      "contributionScore": 0.126,
+      "createdAt": "2016-10-31T21:02:47Z",
+      "pushedAt": "2026-12-21T13:19:17Z",
+      "discoverySignals": [
+        "devops:active",
+        "devops:popular"
+      ]
+    },
+    {
+      "full": "mortennordbye/homelab",
+      "domain": "devops",
+      "ecosystem": "Cert Manager",
+      "stars": 390,
+      "forks": 20,
+      "contributors": 6,
+      "recentCommits": 2245,
+      "trendScore": 0.262,
+      "newScore": 0,
+      "contributionScore": 0.13,
+      "createdAt": "2025-03-06T19:29:47Z",
+      "pushedAt": "2026-12-21T13:57:49Z",
+      "discoverySignals": [
+        "devops:active"
+      ]
+    },
+    {
+      "full": "mongodb/terraform-provider-mongodbatlas",
+      "domain": "devops",
+      "ecosystem": "Mongodb Atlas Provider",
+      "stars": 274,
+      "forks": 218,
+      "contributors": 124,
+      "recentCommits": 212,
+      "trendScore": 0.251,
+      "newScore": 0,
+      "contributionScore": 0.107,
+      "createdAt": "2019-08-15T15:55:57Z",
+      "pushedAt": "2026-12-21T12:07:48Z",
+      "discoverySignals": [
+        "devops:active"
+      ]
+    },
+    {
+      "full": "bjw-s-labs/home-ops",
+      "domain": "cloud",
+      "ecosystem": "K8s At Home",
+      "stars": 874,
+      "forks": 43,
+      "contributors": 20,
+      "recentCommits": 158,
+      "trendScore": 0.251,
+      "newScore": 0.001,
+      "contributionScore": 0.103,
+      "createdAt": "2020-08-14T09:52:47Z",
+      "pushedAt": "2026-12-21T11:33:37Z",
+      "discoverySignals": [
+        "devops:active"
+      ]
+    },
+    {
+      "full": "okta/terraform-provider-okta",
+      "domain": "devops",
+      "ecosystem": "Terraform Provider",
+      "stars": 359,
+      "forks": 286,
+      "contributors": 172,
+      "recentCommits": 53,
+      "trendScore": 0.25,
+      "newScore": 0,
+      "contributionScore": 0.106,
+      "createdAt": "2019-10-15T19:24:00Z",
+      "pushedAt": "2026-12-21T09:51:37Z",
+      "discoverySignals": [
+        "devops:active"
+      ]
+    },
+    {
+      "full": "Azure/Azure-Verified-Modules",
+      "domain": "devops",
+      "ecosystem": "DevOps Libraries",
+      "stars": 593,
+      "forks": 164,
+      "contributors": 55,
+      "recentCommits": 272,
+      "trendScore": 0.252,
+      "newScore": 0,
+      "contributionScore": 0.105,
+      "createdAt": "2023-06-29T13:49:07Z",
+      "pushedAt": "2026-12-21T13:48:09Z",
+      "discoverySignals": [
+        "devops:active"
+      ]
+    },
+    {
+      "full": "Mafyuh/iac",
+      "domain": "devops",
+      "ecosystem": "Docker Compose",
+      "stars": 961,
+      "forks": 59,
+      "contributors": 6,
+      "recentCommits": 874,
+      "trendScore": 0.255,
+      "newScore": 0.001,
+      "contributionScore": 0.112,
+      "createdAt": "2024-08-02T02:56:22Z",
+      "pushedAt": "2026-12-21T12:10:21Z",
+      "discoverySignals": [
+        "devops:active"
+      ]
+    },
+    {
+      "full": "DNSControl/dnscontrol",
+      "domain": "devops",
+      "ecosystem": "Infrastructure As Code",
+      "stars": 4039,
+      "forks": 564,
+      "contributors": 361,
+      "recentCommits": 246,
+      "trendScore": 0.251,
+      "newScore": 0.003,
+      "contributionScore": 0.114,
+      "createdAt": "2016-08-30T17:42:30Z",
+      "pushedAt": "2026-12-21T02:10:24Z",
+      "discoverySignals": [
+        "devops:active",
+        "devops:popular"
+      ]
+    },
+    {
+      "full": "gruntwork-io/terragrunt",
+      "domain": "devops",
+      "ecosystem": "Developer Tools",
+      "stars": 9965,
+      "forks": 1261,
+      "contributors": 373,
+      "recentCommits": 375,
+      "trendScore": 0.254,
+      "newScore": 0.008,
+      "contributionScore": 0.117,
+      "createdAt": "2016-05-23T22:17:48Z",
+      "pushedAt": "2026-12-21T13:32:05Z",
+      "discoverySignals": [
+        "devops:popular"
+      ]
+    },
+    {
+      "full": "bridgecrewio/checkov",
+      "domain": "cloud",
+      "ecosystem": "Aws Security",
+      "stars": 9238,
+      "forks": 1523,
+      "contributors": 447,
+      "recentCommits": 94,
+      "trendScore": 0.243,
+      "newScore": 0.007,
+      "contributionScore": 0.112,
+      "createdAt": "2019-11-27T08:55:14Z",
+      "pushedAt": "2026-12-17T20:29:54Z",
+      "discoverySignals": [
+        "devops:popular"
+      ]
+    },
+    {
+      "full": "gofireflyio/aiac",
+      "domain": "ai",
+      "ecosystem": "Amazon Bedrock",
+      "stars": 3785,
+      "forks": 293,
+      "contributors": 12,
+      "recentCommits": 0,
+      "trendScore": 0.001,
+      "newScore": 0.003,
+      "contributionScore": 0,
+      "createdAt": "2022-12-07T07:29:50Z",
+      "pushedAt": "2026-03-24T10:56:24Z",
+      "discoverySignals": [
+        "devops:popular"
+      ]
+    },
+    {
+      "full": "terramate-io/terramate",
+      "domain": "devops",
+      "ecosystem": "DevOps Libraries",
+      "stars": 3654,
+      "forks": 130,
+      "contributors": 35,
+      "recentCommits": 227,
+      "trendScore": 0.244,
+      "newScore": 0.003,
+      "contributionScore": 0.101,
+      "createdAt": "2021-09-29T10:33:53Z",
+      "pushedAt": "2026-12-18T15:57:19Z",
+      "discoverySignals": [
+        "devops:popular"
+      ]
+    },
+    {
+      "full": "dnshe/DNSHE-FreeDomains",
+      "domain": "web",
+      "ecosystem": "Web Libraries",
+      "stars": 26340,
+      "forks": 599,
+      "contributors": 2,
+      "recentCommits": 5,
+      "trendScore": 0.153,
+      "newScore": 0.228,
+      "contributionScore": 0.045,
+      "createdAt": "2026-04-26T10:27:09Z",
+      "pushedAt": "2026-11-02T08:10:49Z",
+      "discoverySignals": [
+        "devops:new"
+      ]
+    },
+    {
+      "full": "Jwuthri/Tracely-ai",
+      "domain": "devops",
+      "ecosystem": "Agent Observability",
+      "stars": 1117,
+      "forks": 99,
+      "contributors": 11,
+      "recentCommits": 45,
+      "trendScore": 0.246,
+      "newScore": 0.249,
+      "contributionScore": 0.098,
+      "createdAt": "2026-06-03T16:26:23Z",
+      "pushedAt": "2026-12-19T07:38:45Z",
+      "discoverySignals": [
+        "devops:new"
+      ]
+    },
+    {
+      "full": "getplumber/plumber",
+      "domain": "devops",
+      "ecosystem": "Cicd",
+      "stars": 864,
+      "forks": 38,
+      "contributors": 26,
+      "recentCommits": 236,
+      "trendScore": 0.252,
+      "newScore": 0.044,
+      "contributionScore": 0.104,
+      "createdAt": "2026-01-19T08:20:05Z",
+      "pushedAt": "2026-12-21T12:57:37Z",
+      "discoverySignals": [
+        "devops:new"
+      ]
+    },
+    {
+      "full": "jwuthri-cloud/Tracely-ai",
+      "domain": "devops",
+      "ecosystem": "Agent Evaluation",
+      "stars": 841,
+      "forks": 79,
+      "contributors": 2,
+      "recentCommits": 23,
+      "trendScore": 0.197,
+      "newScore": 0.446,
+      "contributionScore": 0.077,
+      "createdAt": "2026-10-11T15:38:03Z",
+      "pushedAt": "2026-11-30T18:13:33Z",
+      "discoverySignals": [
+        "devops:new"
+      ]
+    },
+    {
+      "full": "prod-forge/backend",
+      "domain": "devops",
+      "ecosystem": "Architecture Api",
+      "stars": 486,
+      "forks": 31,
+      "contributors": 10,
+      "recentCommits": 169,
+      "trendScore": 0.227,
+      "newScore": 0.112,
+      "contributionScore": 0.093,
+      "createdAt": "2026-03-05T12:44:10Z",
+      "pushedAt": "2026-12-12T15:59:29Z",
+      "discoverySignals": [
+        "devops:new"
+      ]
+    },
+    {
+      "full": "ClouGence/open-cdm",
+      "domain": "databases",
+      "ecosystem": "Database Access",
+      "stars": 453,
+      "forks": 108,
+      "contributors": 20,
+      "recentCommits": 82,
+      "trendScore": 0.25,
+      "newScore": 0.214,
+      "contributionScore": 0.101,
+      "createdAt": "2026-05-12T09:09:42Z",
+      "pushedAt": "2026-12-21T05:35:15Z",
+      "discoverySignals": [
+        "devops:new"
+      ]
+    },
+    {
+      "full": "sourcemeta/jsonschema",
+      "domain": "devops",
+      "ecosystem": "Json Schema",
+      "stars": 325,
+      "forks": 44,
+      "contributors": 22,
+      "recentCommits": 56,
+      "trendScore": 0.25,
+      "newScore": 0,
+      "contributionScore": 0.101,
+      "createdAt": "2024-05-18T18:43:27Z",
+      "pushedAt": "2026-12-21T13:57:24Z",
+      "discoverySignals": [
+        "devops:active"
+      ]
+    },
+    {
+      "full": "woodpecker-ci/woodpecker",
+      "domain": "devops",
+      "ecosystem": "Automation",
+      "stars": 8430,
+      "forks": 787,
+      "contributors": 724,
+      "recentCommits": 469,
+      "trendScore": 0.254,
+      "newScore": 0.007,
+      "contributionScore": 0.13,
+      "createdAt": "2019-04-03T18:06:38Z",
+      "pushedAt": "2026-12-21T13:04:41Z",
+      "discoverySignals": [
+        "devops:active"
+      ]
+    },
+    {
+      "full": "RexGould77/cd-ci-kit",
+      "domain": "ai",
+      "ecosystem": "Agent Skills",
+      "stars": 294,
+      "forks": 0,
+      "contributors": 1,
+      "recentCommits": 4,
+      "trendScore": 0.353,
+      "newScore": 0.601,
+      "contributionScore": 0.1,
+      "createdAt": "2026-12-21T10:47:51Z",
+      "pushedAt": "2026-12-21T13:01:22Z",
+      "discoverySignals": [
+        "devops:active"
+      ]
+    },
+    {
+      "full": "dofuuz/python-soxr",
+      "domain": "ai",
+      "ecosystem": "Audio Processing",
+      "stars": 120,
+      "forks": 16,
+      "contributors": 3,
+      "recentCommits": 19,
+      "trendScore": 0.241,
+      "newScore": 0,
+      "contributionScore": 0.097,
+      "createdAt": "2021-04-28T13:16:50Z",
+      "pushedAt": "2026-12-18T03:59:57Z",
+      "discoverySignals": [
+        "dependency:pytorch/pytorch"
+      ]
+    },
+    {
+      "full": "pypa/setuptools",
+      "domain": "devops",
+      "ecosystem": "DevOps Libraries",
+      "stars": 2883,
+      "forks": 1478,
+      "contributors": 657,
+      "recentCommits": 63,
+      "trendScore": 0.105,
+      "newScore": 0.002,
+      "contributionScore": 0.063,
+      "createdAt": "2016-03-29T14:02:33Z",
+      "pushedAt": "2026-10-29T14:39:21Z",
+      "discoverySignals": [
+        "dependency:pytorch/pytorch"
+      ]
+    },
+    {
+      "full": "AI-Hypercomputer/cloud-accelerator-diagnostics",
+      "domain": "ai",
+      "ecosystem": "AI Libraries",
+      "stars": 33,
+      "forks": 17,
+      "contributors": 11,
+      "recentCommits": 15,
+      "trendScore": 0.249,
+      "newScore": 0,
+      "contributionScore": 0.1,
+      "createdAt": "2024-03-04T21:45:13Z",
+      "pushedAt": "2026-12-21T02:28:31Z",
+      "discoverySignals": [
+        "dependency:pytorch/pytorch"
+      ]
+    },
+    {
+      "full": "jax-ml/jax",
+      "domain": "ai",
+      "ecosystem": "Jax",
+      "stars": 36815,
+      "forks": 4015,
+      "contributors": 1220,
+      "recentCommits": 1956,
+      "trendScore": 0.269,
+      "newScore": 0.029,
+      "contributionScore": 0.165,
+      "createdAt": "2018-10-25T21:25:02Z",
+      "pushedAt": "2026-12-21T14:00:22Z",
+      "discoverySignals": [
+        "dependency:pytorch/pytorch"
+      ]
+    },
+    {
+      "full": "patrick-kidger/jaxtyping",
+      "domain": "ai",
+      "ecosystem": "Python Typing",
+      "stars": 1893,
+      "forks": 112,
+      "contributors": 41,
+      "recentCommits": 3,
+      "trendScore": 0.228,
+      "newScore": 0.002,
+      "contributionScore": 0.092,
+      "createdAt": "2022-06-23T13:35:25Z",
+      "pushedAt": "2026-12-13T08:38:52Z",
+      "discoverySignals": [
+        "dependency:pytorch/pytorch"
+      ]
+    },
+    {
+      "full": "pytest-dev/pytest-xdist",
+      "domain": "ai",
+      "ecosystem": "Pytest Plugin",
+      "stars": 1947,
+      "forks": 334,
+      "contributors": 135,
+      "recentCommits": 22,
+      "trendScore": 0.247,
+      "newScore": 0.001,
+      "contributionScore": 0.103,
+      "createdAt": "2015-09-01T18:51:45Z",
+      "pushedAt": "2026-12-20T10:23:25Z",
+      "discoverySignals": [
+        "dependency:pytorch/pytorch"
+      ]
+    },
+    {
+      "full": "HypothesisWorks/hypothesis",
+      "domain": "ai",
+      "ecosystem": "Property Based Testing",
+      "stars": 9433,
+      "forks": 747,
+      "contributors": 396,
+      "recentCommits": 466,
+      "trendScore": 0.251,
+      "newScore": 0.007,
+      "contributionScore": 0.118,
+      "createdAt": "2013-03-10T13:51:19Z",
+      "pushedAt": "2026-12-20T13:13:24Z",
+      "discoverySignals": [
+        "dependency:pytorch/pytorch"
+      ]
+    },
+    {
+      "full": "PyWavelets/pywt",
+      "domain": "ai",
+      "ecosystem": "Continuous Wavelet",
+      "stars": 2421,
+      "forks": 560,
+      "contributors": 73,
+      "recentCommits": 7,
+      "trendScore": 0.195,
+      "newScore": 0.002,
+      "contributionScore": 0.08,
+      "createdAt": "2013-07-22T20:10:04Z",
+      "pushedAt": "2026-12-01T07:36:05Z",
+      "discoverySignals": [
+        "dependency:pytorch/pytorch"
+      ]
+    },
+    {
+      "full": "python/mypy",
+      "domain": "ai",
+      "ecosystem": "Linter",
+      "stars": 20784,
+      "forks": 3516,
+      "contributors": 882,
+      "recentCommits": 264,
+      "trendScore": 0.256,
+      "newScore": 0.016,
+      "contributionScore": 0.132,
+      "createdAt": "2012-12-07T13:30:23Z",
+      "pushedAt": "2026-12-21T06:44:12Z",
+      "discoverySignals": [
+        "dependency:pytorch/pytorch"
+      ]
+    },
+    {
+      "full": "ezyang/ghstack",
+      "domain": "ai",
+      "ecosystem": "AI Libraries",
+      "stars": 1019,
+      "forks": 86,
+      "contributors": 51,
+      "recentCommits": 1,
+      "trendScore": 0.154,
+      "newScore": 0.001,
+      "contributionScore": 0.063,
+      "createdAt": "2018-10-15T03:09:53Z",
+      "pushedAt": "2026-11-16T18:53:06Z",
+      "discoverySignals": [
+        "dependency:pytorch/pytorch"
+      ]
+    },
+    {
+      "full": "pytest-dev/pytest",
+      "domain": "web",
+      "ecosystem": "Unit Testing",
+      "stars": 14968,
+      "forks": 3914,
+      "contributors": 1222,
+      "recentCommits": 302,
+      "trendScore": 0.257,
+      "newScore": 0.012,
+      "contributionScore": 0.143,
+      "createdAt": "2015-06-15T20:28:27Z",
+      "pushedAt": "2026-12-21T08:35:35Z",
+      "discoverySignals": [
+        "dependency:pytorch/pytorch"
+      ]
+    },
+    {
+      "full": "sympy/sympy",
+      "domain": "ai",
+      "ecosystem": "Computer Algebra",
+      "stars": 15218,
+      "forks": 5941,
+      "contributors": 1625,
+      "recentCommits": 979,
+      "trendScore": 0.261,
+      "newScore": 0.012,
+      "contributionScore": 0.164,
+      "createdAt": "2010-04-30T20:37:14Z",
+      "pushedAt": "2026-12-20T16:11:00Z",
+      "discoverySignals": [
+        "dependency:pytorch/pytorch"
+      ]
+    },
+    {
+      "full": "tox-dev/filelock",
+      "domain": "ai",
+      "ecosystem": "File Locking",
+      "stars": 994,
+      "forks": 243,
+      "contributors": 116,
+      "recentCommits": 391,
+      "trendScore": 0.246,
+      "newScore": 0.001,
+      "contributionScore": 0.106,
+      "createdAt": "2014-02-23T00:29:27Z",
+      "pushedAt": "2026-12-19T03:38:50Z",
+      "discoverySignals": [
+        "dependency:pytorch/pytorch"
+      ]
+    },
+    {
+      "full": "onnx/ir-py",
+      "domain": "ai",
+      "ecosystem": "Computation Graph",
+      "stars": 53,
+      "forks": 27,
+      "contributors": 23,
+      "recentCommits": 43,
+      "trendScore": 0.249,
+      "newScore": 0,
+      "contributionScore": 0.101,
+      "createdAt": "2025-05-14T03:03:53Z",
+      "pushedAt": "2026-12-21T00:36:52Z",
+      "discoverySignals": [
+        "dependency:pytorch/pytorch"
+      ]
+    },
+    {
+      "full": "pygments/pygments",
+      "domain": "ai",
+      "ecosystem": "Syntax Highlighting",
+      "stars": 2233,
+      "forks": 1031,
+      "contributors": 950,
+      "recentCommits": 1,
+      "trendScore": 0.015,
+      "newScore": 0.002,
+      "contributionScore": 0.036,
+      "createdAt": "2019-08-31T15:46:03Z",
+      "pushedAt": "2026-09-27T07:00:56Z",
+      "discoverySignals": [
+        "dependency:pytorch/pytorch"
+      ]
+    },
+    {
+      "full": "numpy/numpy",
+      "domain": "ai",
+      "ecosystem": "Numpy",
+      "stars": 33719,
+      "forks": 13156,
+      "contributors": 2223,
+      "recentCommits": 580,
+      "trendScore": 0.272,
+      "newScore": 0.026,
+      "contributionScore": 0.179,
+      "createdAt": "2010-09-13T23:02:39Z",
+      "pushedAt": "2026-12-21T13:15:51Z",
+      "discoverySignals": [
+        "dependency:pytorch/pytorch"
+      ]
+    },
+    {
+      "full": "pytest-dev/pytest-subtests",
+      "domain": "ai",
+      "ecosystem": "Pytest",
+      "stars": 254,
+      "forks": 26,
+      "contributors": 31,
+      "recentCommits": 0,
+      "trendScore": 0,
+      "newScore": 0,
+      "contributionScore": 0.001,
+      "createdAt": "2019-03-19T21:03:15Z",
+      "pushedAt": "2025-11-10T21:31:50Z",
+      "discoverySignals": [
+        "dependency:pytorch/pytorch"
+      ]
+    },
+    {
+      "full": "scientific-python/spin",
+      "domain": "ai",
+      "ecosystem": "AI Libraries",
+      "stars": 137,
+      "forks": 25,
+      "contributors": 22,
+      "recentCommits": 10,
+      "trendScore": 0.101,
+      "newScore": 0,
+      "contributionScore": 0.041,
+      "createdAt": "2022-10-04T21:15:38Z",
+      "pushedAt": "2026-10-29T00:42:35Z",
+      "discoverySignals": [
+        "dependency:pytorch/pytorch"
+      ]
+    }
+  ],
+  "summary": {
+    "repoCount": 240,
+    "searchEnabled": true,
+    "classifier": "heuristic fallback"
+  }
+}
